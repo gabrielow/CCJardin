@@ -1,0 +1,54 @@
+# Guía de Redacción y Criterios Editoriales del Proyecto
+**Municipalidad de Jardín América, Provincia de Misiones, Argentina**
+**Sistema de Ordenamiento y Gestión Municipal (ControlMuni)**
+
+---
+
+## 1. Propósito de la Guía
+Esta guía centraliza los principios de estilo, tono gramatical y criterios de redacción institucional para la totalidad de la documentación, normativas y comunicaciones del proyecto **ControlMuni**. 
+
+Su objetivo es asegurar que la producción documental mantenga una postura sobria, atemporal, rigurosa y formalmente institucional, adecuada a un ente público de **vida infinita**.
+
+---
+
+## 2. Criterios y Lineamientos de Redacción
+
+### 2.1. Redacción de Contenido Directo (Prohibición de Meta-Lenguaje)
+* **Regla Fundamental:** La documentación debe redactarse de manera **afirmativa, declarativa e institucional**, expresando únicamente la norma, el principio o la especificación técnica final.
+* **Prohibición de Expresiones de Corrección o Justificación Editorial:** Queda prohibido incluir dentro del texto del proyecto expresiones de corrección, comparaciones con versiones previas o explicaciones de edición.
+  - *Incorrecto (Meta-lenguaje):* "Eliminación de jerga efímera en favor de la estandarización procedimental."
+  - *Correcto (Contenido Directo):* "El sistema se fundamenta en la estandarización procedimental, la previsibilidad de los trámites y la soberanía de los datos."
+  - *Incorrecto:* "Se sustituye el uso de carteles por notificaciones virtuales."
+  - *Correcto:* "Toda la difusión institucional y notificación de actuaciones se realiza exclusivamente a través de los portales virtuales y canales electrónicos oficiales."
+
+### 2.2. Impersonalidad del Estado y Neutralidad Institucional
+* **Sujeto Gramatical:** El sujeto de la redacción es la **Municipalidad de Jardín América**, la **Administración Pública Municipal** o el **Sistema ControlMuni**.
+* **Prohibición de Menciones Personales o Partidarias:** No se utilizarán nombres propios, rostros, firmas promocionales, cargos circunstanciales ni eslogans de gestión de los funcionarios en funciones.
+* **Cuidado de Recursos Públicos:** La redacción reflejará el uso responsable de los bienes comunitarios, prohibiendo cualquier erogación en publicidad personal o papelería superflua.
+
+### 2.3. Tono Normativo y Perdurabilidad (Vida Infinita)
+* **Atemporalidad:** Los textos deben estar concebidos para conservar su validez y vigencia procedimental a lo largo de décadas, evitando modas lingüísticas, anglicismos innecesarios o referencias temporales efímeras.
+* **Modo Verbal:** Utilización del presente del indicativo para enunciar principios y normas (*"Establece"*, *"Garantiza"*, *"Regula"*), e infinitivo para especificaciones de procedimientos (*"Estandarizar"*, *"Registrar"*, *"Auditar"*).
+
+### 2.4. Separación entre Conceptos Estratégicos y Detalles Técnicos de Software
+* **Regla de Abstracción Institucional:** Las ideas del proyecto expresan la visión, el ordenamiento normativo y los procesos administrativos de la Municipalidad.
+* **Exclusión de Jerga de Software Especifica:** Los detalles técnicos puntuales de desarrollo de software (marcas de motores de bases de datos, nombres de lenguajes de programación, librerías o siglas de formatos de archivo específicos) pertenecen al ámbito del manual técnico de implementación, por lo que **no deben figurar en la redacción estratégica e institucional del proyecto**.
+  - *Incorrecto (Detalle técnico innecesario):* "Soberanía de datos mediante bases PostgreSQL y exportación PDF/A o JSON."
+  - *Correcto (Concepto Estratégico):* "Soberanía de datos mediante almacenamiento relacional independiente y formatos abiertos e interoperables de archivo."
+
+### 2.5. Estructura y Claridad de la Información
+* **Desglose Analítico:** Uso de tablas, viñetas y diagramas claros para facilitar la lectura por parte de las autoridades y los ciudadanos.
+* **Precisión Técnica y Legitimidad:** Utilizar terminología del derecho administrativo, la ciencia contable y la ingeniería de procesos (ej: *Reserva Preventiva*, *Compromiso*, *Devengado*, *Orden de Pago*, *Trazabilidad Registral*, *Dominio Catastral*).
+
+---
+
+## 3. Matriz de Corrección Estilística
+
+| Expresión a Evitar (Meta-Lenguaje / Coyuntural) | Redacción Institucional Correcta (Directa) |
+| :--- | :--- |
+| "Eliminación de jerga efímera..." | "El marco institucional se rige por..." |
+| "Formatos PostgreSQL, PDF/A, JSON..." | "Formatos abiertos e interoperables de almacenamiento y archivo..." |
+| "Cambio del término X por Y..." | "La estandarización procedimental contempla..." |
+| "En lugar de usar carteles físicos se..." | "Toda difusión se canaliza por el Portal Virtual Institucional..." |
+| "Modernización y tecnología de punta..." | "Integridad del registro digital y soberanía de los datos..." |
+| "Gestión del Intendente [Nombre]..." | "Municipalidad de Jardín América..." |

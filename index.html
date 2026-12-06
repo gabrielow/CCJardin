@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ControlMuni - Sistema de Ordenamiento y Gestión Municipal | Jardín América, Misiones</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div id="app-container">
+
+  <!-- Sidebar Navigation -->
+  <aside class="sidebar">
+    <div>
+      <div class="brand-header">
+        <div class="brand-logo">
+          <i class="fa-solid fa-landmark"></i>
+        </div>
+        <div>
+          <div class="brand-title">ControlMuni</div>
+          <div class="brand-subtitle">Jardín América</div>
+        </div>
+      </div>
+
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a class="nav-link active" data-target="sec-pilares">
+            <span class="nav-icon"><i class="fa-solid fa-layer-group"></i></span>
+            <span>Pilares Estratégicos</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-target="sec-gobierno">
+            <span class="nav-icon"><i class="fa-solid fa-users-gear"></i></span>
+            <span>Gobierno y Roles</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-target="sec-marco">
+            <span class="nav-icon"><i class="fa-solid fa-scroll"></i></span>
+            <span>Marco Institucional</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-target="sec-dashboard">
+            <span class="nav-icon"><i class="fa-solid fa-chart-line"></i></span>
+            <span>Control de Gestión</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-target="sec-tramites">
+            <span class="nav-icon"><i class="fa-solid fa-box-archive"></i></span>
+            <span>Registro de Expedientes</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-target="sec-proyectos">
+            <span class="nav-icon"><i class="fa-solid fa-diagram-project"></i></span>
+            <span>Proyectos y Adhesiones</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-target="sec-rentas">
+            <span class="nav-icon"><i class="fa-solid fa-scale-balanced"></i></span>
+            <span>Ordenamiento Tributario</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-target="sec-patrimonio">
+            <span class="nav-icon"><i class="fa-solid fa-truck-monster"></i></span>
+            <span>Patrimonio e Inventario</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-target="sec-reclamos">
+            <span class="nav-icon"><i class="fa-solid fa-map-location-dot"></i></span>
+            <span>Incidencias Territoriales</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-target="sec-contribuyentes">
+            <span class="nav-icon"><i class="fa-solid fa-address-book"></i></span>
+            <span>Padrón Unificado</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="sidebar-footer">
+      <div class="user-badge">
+        <div class="user-avatar">JA</div>
+        <div class="user-info">
+          <span class="user-name">Administración Municipal</span>
+          <span class="user-role">Municipalidad Jardín América</span>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content Wrapper -->
+  <main class="main-wrapper">
+    <!-- Topbar Header -->
+    <header class="topbar">
+      <h1 class="page-header-title" id="current-page-title">Pilares Estratégicos</h1>
+      <div class="header-actions">
+        <span class="badge badge-success"><i class="fa-solid fa-shield-halved"></i> Sistema Operativo Continuo</span>
+        <button class="btn btn-outline" onclick="openModal('modal-tramite')">
+          <i class="fa-solid fa-folder-plus"></i> Caratular Expediente
+        </button>
+        <button class="btn btn-outline" onclick="openModal('modal-reclamo')">
+          <i class="fa-solid fa-pen-to-square"></i> Asentar Incidencia
+        </button>
+        <button class="btn btn-primary" onclick="openModal('modal-proyecto')">
+          <i class="fa-solid fa-diagram-project"></i> Proyecto / Adhesión
+        </button>
+      </div>
+    </header>
+
+    <!-- Page Body Area -->
+    <div class="content-area">
+
+      <!-- SECTION 0: PILARES ESTRATÉGICOS -->
+      <section id="sec-pilares" class="page-section active">
+        <div class="hero-banner">
+          <span class="hero-tag"><i class="fa-solid fa-tree"></i> Jardín América • Gestión Municipal</span>
+          <h2 class="hero-title">Los 4 Pilares de la Gestión</h2>
+          <p class="hero-text">
+            Cuentas claras, Salud, Seguridad y Educación. ControlMuni es la base administrativa transversal que ordena, registra y hace auditables los proyectos, expedientes, recursos e indicadores de cada pilar.
+          </p>
+        </div>
+
+        <div class="pillar-summary-grid" id="pillar-cards-container">
+          <!-- JS Population -->
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title"><i class="fa-solid fa-table-columns"></i> Matriz de Aplicación por Pilar</h3>
+          </div>
+          <div class="table-responsive">
+            <table class="custom-table">
+              <thead>
+                <tr>
+                  <th>Pilar</th>
+                  <th>Base ControlMuni</th>
+                  <th>Módulo específico</th>
+                  <th>Indicador principal</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Cuentas claras</strong></td>
+                  <td>Expedientes, Control de Gestión, Tributario, Finanzas, Patrimonio, Padrón.</td>
+                  <td>Imputación por pilar y tablero de transparencia.</td>
+                  <td>Trazabilidad completa de expedientes y gastos.</td>
+                </tr>
+                <tr>
+                  <td><strong>Salud</strong></td>
+                  <td>Expedientes, Finanzas, Padrón, Incidencias.</td>
+                  <td>Programas, efectores y rendiciones.</td>
+                  <td>Adhesiones vigentes con rendición al día.</td>
+                </tr>
+                <tr>
+                  <td><strong>Seguridad</strong></td>
+                  <td>Expedientes, Finanzas, Patrimonio, Incidencias.</td>
+                  <td>Iniciativas, hitos y equipamiento afectado.</td>
+                  <td>Hitos cumplidos e inversión ejecutada.</td>
+                </tr>
+                <tr>
+                  <td><strong>Educación</strong></td>
+                  <td>Expedientes, Padrón, Incidencias, Finanzas.</td>
+                  <td>Establecimientos, acompañamiento y capital humano.</td>
+                  <td>Establecimientos acompañados y acciones ejecutadas.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- SECTION 0B: GOBIERNO Y ROLES -->
+      <section id="sec-gobierno" class="page-section">
+        <div class="hero-banner">
+          <span class="hero-tag"><i class="fa-solid fa-users-gear"></i> Pilar Cuentas claras • Gobierno abierto</span>
+          <h2 class="hero-title">Gobierno y Roles</h2>
+          <p class="hero-text">
+            El Ejecutivo administra y rinde; el Legislativo norma y controla. Esta vista ordena el organigrama funcional, las responsabilidades de cada rol, la separación de funciones y los controles que hacen trazable cada decisión.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title"><i class="fa-solid fa-landmark-flag"></i> Ejecutivo municipal</h3>
+              <span class="badge badge-success">Ejecuta y rinde</span>
+            </div>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-circle-check"></i> Conduce la gestión y ejecuta el presupuesto.</li>
+              <li><i class="fa-solid fa-circle-check"></i> Administra ingresos, gastos y patrimonio.</li>
+              <li><i class="fa-solid fa-circle-check"></i> Rinde cuentas al Concejo, al HTCM y a la ciudadanía.</li>
+            </ul>
+            <p class="muted-note"><strong>Límite:</strong> no puede crear obligaciones sin norma ni crédito presupuestario.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title"><i class="fa-solid fa-gavel"></i> Legislativo municipal</h3>
+              <span class="badge badge-info">Norma y controla</span>
+            </div>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-circle-check"></i> Sanciona ordenanzas, presupuesto, tarifaria y moratorias.</li>
+              <li><i class="fa-solid fa-circle-check"></i> Controla la ejecución mediante pedidos de informe.</li>
+              <li><i class="fa-solid fa-circle-check"></i> Dictamina en comisiones y aprueba la rendición.</li>
+            </ul>
+            <p class="muted-note"><strong>Límite:</strong> no administra ni ejecuta el gasto.</p>
+          </div>
+        </div>
+
+        <div class="rule-banner">
+          <div class="rule-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+          <div>
+            <strong>Regla de oro de la separación de funciones</strong>
+            <p>Quien autoriza no paga, quien paga no registra, quien registra no controla. Ningún rol puede concentrar dos etapas del mismo circuito.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title"><i class="fa-solid fa-sitemap"></i> Organigrama funcional</h3>
+            <span class="badge badge-warning">Modelo sujeto a validación</span>
+          </div>
+
+          <div class="org-columns">
+            <div class="org-panel">
+              <h4 class="org-panel-title"><i class="fa-solid fa-building-columns"></i> Rama ejecutiva</h4>
+
+              <div class="org-tier">
+                <div class="org-node org-node-head">
+                  Intendente
+                  <small>Dirección política y rendición general</small>
+                </div>
+              </div>
+              <div class="org-down"><i class="fa-solid fa-arrow-down-long"></i></div>
+
+              <div class="org-tier org-tier-grid">
+                <div class="org-unit">
+                  <strong>Secretaría de Hacienda</strong>
+                  Contaduría · Tesorería · Compras · Rentas · Patrimonio
+                </div>
+                <div class="org-unit">
+                  <strong>Secretaría General</strong>
+                  Mesa de Entradas · Atención al Vecino · Comunicación
+                </div>
+                <div class="org-unit">
+                  <strong>Secretaría de Gobierno</strong>
+                  Inspección General · Tránsito · Seguridad Ciudadana
+                </div>
+                <div class="org-unit">
+                  <strong>Secretaría de Obras y Servicios</strong>
+                  Obras Públicas · Corralón · Servicios Urbanos
+                </div>
+                <div class="org-unit">
+                  <strong>Secretarías Sociales</strong>
+                  Salud · Educación · Desarrollo Social
+                </div>
+              </div>
+
+              <div class="org-down"><i class="fa-solid fa-arrow-down-long"></i></div>
+              <p class="org-tier-label">Unidades transversales de apoyo y control</p>
+              <div class="org-transversal">
+                <span class="org-chip">Modernización y Sistemas</span>
+                <span class="org-chip">Auditoría Interna</span>
+                <span class="org-chip">Asesoría Legal</span>
+                <span class="org-chip">Recursos Humanos</span>
+              </div>
+            </div>
+
+            <div class="org-panel">
+              <h4 class="org-panel-title"><i class="fa-solid fa-gavel"></i> Rama legislativa</h4>
+
+              <div class="org-tier">
+                <div class="org-node org-node-head org-node-leg">
+                  Concejo Deliberante
+                  <small>Representación, sanción y control político</small>
+                </div>
+              </div>
+              <div class="org-down"><i class="fa-solid fa-arrow-down-long"></i></div>
+
+              <div class="org-tier">
+                <div class="org-node">Presidencia del Concejo</div>
+              </div>
+              <div class="org-down"><i class="fa-solid fa-arrow-down-long"></i></div>
+
+              <div class="org-tier org-tier-grid org-tier-2">
+                <div class="org-unit">
+                  <strong>Hacienda y Presupuesto</strong>
+                  Presupuesto · ejecución · balances
+                </div>
+                <div class="org-unit">
+                  <strong>Legislación y Asuntos Legales</strong>
+                  Ordenanzas · código · carta orgánica
+                </div>
+                <div class="org-unit">
+                  <strong>Obras y Servicios</strong>
+                  PAOP · licitaciones · servicios
+                </div>
+                <div class="org-unit">
+                  <strong>Control y Auditoría</strong>
+                  Informes · observaciones · seguimiento
+                </div>
+              </div>
+
+              <div class="org-down"><i class="fa-solid fa-arrow-down-long"></i></div>
+              <div class="org-tier">
+                <div class="org-node">Secretaría del Concejo</div>
+              </div>
+
+              <p class="org-tier-label">Control externo e independiente</p>
+              <div class="org-transversal">
+                <span class="org-chip">Comisión Auditora Externa</span>
+                <span class="org-chip">HTCM</span>
+                <span class="org-chip">Ciudadanía</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="muted-note">Las denominaciones de secretarías, comisiones y unidades deben validarse con el organigrama y el reglamento vigentes. El modelo distingue funciones, no nombres.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title"><i class="fa-solid fa-id-badge"></i> Catálogo de roles funcionales</h3>
+            <span class="muted-note" id="roles-count" style="margin:0;"></span>
+          </div>
+
+          <div class="role-filter" id="role-filter">
+            <button type="button" class="role-filter-btn active" data-rol="Todos">Todos</button>
+            <button type="button" class="role-filter-btn" data-rol="Ejecutivo">Ejecutivo</button>
+            <button type="button" class="role-filter-btn" data-rol="Legislativo">Legislativo</button>
+            <button type="button" class="role-filter-btn" data-rol="Control">Control y auditoría</button>
+          </div>
+
+          <div class="role-grid" id="roles-container">
+            <!-- JS Population -->
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title"><i class="fa-solid fa-link"></i> Tres cadenas, una fuente única</h3>
+          </div>
+          <div class="chain-grid" id="cadenas-container">
+            <!-- JS Population -->
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title"><i class="fa-solid fa-shield-halved"></i> Cuatro controles complementarios</h3>
+          </div>
+          <div class="control-grid" id="controles-container">
+            <!-- JS Population -->
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title"><i class="fa-solid fa-table-list"></i> Matriz RACI de procesos críticos</h3>
+          </div>
+          <div class="raci-legend">
+            <span><strong>R</strong> responsable de hacer</span>
+            <span><strong>A</strong> aprueba</span>
+            <span><strong>C</strong> consultado</span>
+            <span><strong>I</strong> informado</span>
+          </div>
+          <div class="table-responsive">
+            <table class="custom-table">
+              <thead>
+                <tr>
+                  <th>Proceso</th>
+                  <th>R</th>
+                  <th>A</th>
+                  <th>C</th>
+                  <th>I</th>
+                </tr>
+              </thead>
+              <tbody id="raci-body">
+                <!-- JS Population -->
+              </tbody>
+            </table>
+          </div>
+          <p class="muted-note">Regla de consistencia: ningún proceso puede tener más de un responsable de aprobación y ningún responsable de ejecución puede aprobar su propio acto.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title"><i class="fa-solid fa-route"></i> Hoja de ruta de optimización</h3>
+          </div>
+          <div class="timeline" id="fases-container">
+            <!-- JS Population -->
+          </div>
+          <p class="muted-note">El avance entre fases exige un criterio verificable: expedientes codificados, gasto con circuito completo, roles activos e información pública validable.</p>
+        </div>
+      </section>
+
+
+      <!-- SECTION 1: MARCO INSTITUCIONAL -->
+      <section id="sec-marco" class="page-section">
+        <div class="hero-banner">
+          <span class="hero-tag"><i class="fa-solid fa-tree"></i> Jardín América • Provincia de Misiones</span>
+          <h2 class="hero-title">Sistema de Ordenamiento y Gestión Municipal (ControlMuni)</h2>
+          <p class="hero-text">
+            Plataforma institucional concebida bajo principios de permanencia, orden procedimental, eficiencia sólida y preservación inalterable del legado administrativo del Municipio. Constituye la base transversal de aplicación de los cuatro pilares: Cuentas claras, Salud, Seguridad y Educación.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title"><i class="fa-solid fa-eye" style="color:var(--primary);"></i> Visión Institucional</h3>
+            </div>
+            <p style="color:var(--text-sub); line-height:1.6;">
+              Constituir a la Municipalidad de Jardín América en una institución ejemplar por su ordenamiento normativo, la claridad de sus procedimientos administrativos y la intangibilidad de su archivo público, garantizando una administración justa, predecible y eficiente para las generaciones presentes y futuras.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title"><i class="fa-solid fa-bullseye" style="color:var(--secondary);"></i> Misión Institucional</h3>
+            </div>
+            <p style="color:var(--text-sub); line-height:1.6;">
+              Administrar equitativamente los recursos públicos, ordenar el desarrollo territorial y registrar con precisión inalterable los actos administrativos y obligaciones tributarias de Jardín América, mediante procesos universales, auditables y sostenibles en el tiempo.
+            </p>
+          </div>
+        </div>
+
+        <h3 style="margin-bottom:1rem;"><i class="fa-solid fa-building-columns" style="color:var(--accent);"></i> Principios Rectores de Vida Infinita</h3>
+        
+        <div class="pillar-grid">
+          <div class="pillar-card">
+            <h4><i class="fa-solid fa-vault"></i> 1. Preservación del Legado Documental</h4>
+            <p style="font-size:0.875rem; color:var(--text-sub);">Todo acto administrativo constituye patrimonio público inalterable con trazabilidad histórica completa a través de las décadas.</p>
+          </div>
+          <div class="pillar-card">
+            <h4><i class="fa-solid fa-diagram-project"></i> 2. Determinismo y Claridad Procedimental</h4>
+            <p style="font-size:0.875rem; color:var(--text-sub);">Secuencias claras y explícitas de requisitos y pasos para cada trámite municipal, eliminando la discrecionalidad.</p>
+          </div>
+          <div class="pillar-card">
+            <h4><i class="fa-solid fa-bullseye"></i> 3. Eficiencia Sólida y Solución Real</h4>
+            <p style="font-size:0.875rem; color:var(--text-sub);">Orientación pragmática a resolver con precisión y celeridad los problemas de servicios públicos e infraestructura del municipio.</p>
+          </div>
+          <div class="pillar-card">
+            <h4><i class="fa-solid fa-database"></i> 4. Soberanía e Independencia de Datos</h4>
+            <p style="font-size:0.875rem; color:var(--text-sub);">Formatos universales y abiertos que garantizan que el patrimonio de información pertenezca siempre al Municipio.</p>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- SECTION 2: CONTROL DE GESTIÓN -->
+      <section id="sec-dashboard" class="page-section">
+        <div class="grid-4">
+          <div class="stat-card">
+            <div>
+              <div class="stat-title">Expedientes en Tramitación</div>
+              <div class="stat-value">148</div>
+              <div class="stat-trend positive"><i class="fa-solid fa-circle-check"></i> Cumplimiento procedimental</div>
+            </div>
+            <div class="stat-icon-wrapper" style="background:var(--primary-light); color:var(--primary);">
+              <i class="fa-solid fa-boxes-packing"></i>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div>
+              <div class="stat-title">Recaudación Mensual Consolidada</div>
+              <div class="stat-value">$ 18.4M</div>
+              <div class="stat-trend positive"><i class="fa-solid fa-arrow-trend-up"></i> Equilibrio fiscal</div>
+            </div>
+            <div class="stat-icon-wrapper" style="background:var(--accent-light); color:var(--accent);">
+              <i class="fa-solid fa-coins"></i>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div>
+              <div class="stat-title">Resolución de Incidencias</div>
+              <div class="stat-value">94.2%</div>
+              <div class="stat-trend positive"><i class="fa-solid fa-clock"></i> Respuesta efectiva</div>
+            </div>
+            <div class="stat-icon-wrapper" style="background:rgba(14, 165, 233, 0.15); color:var(--secondary);">
+              <i class="fa-solid fa-hammer"></i>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div>
+              <div class="stat-title">Padrón Tributario Al Día</div>
+              <div class="stat-value" id="stat-padron-al-dia">—</div>
+              <div class="stat-trend warning"><i class="fa-solid fa-balance-scale"></i> Dato agregado — sin identidades</div>
+            </div>
+            <div class="stat-icon-wrapper" style="background:rgba(239, 68, 68, 0.15); color:var(--danger);">
+              <i class="fa-solid fa-address-card"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title"><i class="fa-solid fa-chart-column"></i> Carga Procesal por Dependencia Municipal</h3>
+            </div>
+            <div style="height: 220px; display:flex; align-items:flex-end; gap:1.5rem; padding-top:2rem; justify-content:space-around;">
+              <div style="text-align:center; flex:1;">
+                <div style="height:140px; background:var(--primary); border-radius:6px 6px 0 0; width:100%;"></div>
+                <span style="font-size:0.75rem; color:var(--text-muted); display:block; margin-top:0.5rem;">Secretaría General</span>
+              </div>
+              <div style="text-align:center; flex:1;">
+                <div style="height:90px; background:var(--secondary); border-radius:6px 6px 0 0; width:100%;"></div>
+                <span style="font-size:0.75rem; color:var(--text-muted); display:block; margin-top:0.5rem;">Obras Privadas</span>
+              </div>
+              <div style="text-align:center; flex:1;">
+                <div style="height:160px; background:var(--accent); border-radius:6px 6px 0 0; width:100%;"></div>
+                <span style="font-size:0.75rem; color:var(--text-muted); display:block; margin-top:0.5rem;">Rentas</span>
+              </div>
+              <div style="text-align:center; flex:1;">
+                <div style="height:60px; background:#a855f7; border-radius:6px 6px 0 0; width:100%;"></div>
+                <span style="font-size:0.75rem; color:var(--text-muted); display:block; margin-top:0.5rem;">Inspección General</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title"><i class="fa-solid fa-clock-rotate-left"></i> Registro de Actos Administrativos</h3>
+            </div>
+            <ul style="list-style:none; display:flex; flex-direction:column; gap:1rem;">
+              <li style="display:flex; justify-content:space-between; border-bottom:1px solid var(--border-color); padding-bottom:0.5rem;">
+                <span><i class="fa-solid fa-file-signature" style="color:var(--primary);"></i> Dictamen emitido para Expediente EXP-2026-0040</span>
+                <small style="color:var(--text-muted);">Auditable</small>
+              </li>
+              <li style="display:flex; justify-content:space-between; border-bottom:1px solid var(--border-color); padding-bottom:0.5rem;">
+                <span><i class="fa-solid fa-wrench" style="color:var(--accent);"></i> Incidencia INC-1092 asignada a Servicios Urbanos</span>
+                <small style="color:var(--text-muted);">En Ejecución</small>
+              </li>
+              <li style="display:flex; justify-content:space-between; border-bottom:1px solid var(--border-color); padding-bottom:0.5rem;">
+                <span><i class="fa-solid fa-scale-balanced" style="color:var(--secondary);"></i> Emisión oficial de Padrón Tributario Periodo Vigente</span>
+                <small style="color:var(--text-muted);">Registrado</small>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title"><i class="fa-solid fa-layer-group"></i> Distribución por Pilar Estratégico</h3>
+          </div>
+          <div class="pillar-dashboard-grid" id="pillar-dashboard-container">
+            <!-- JS Population -->
+          </div>
+        </div>
+      </section>
+
+
+      <!-- SECTION 3: REGISTRO DE EXPEDIENTES -->
+      <section id="sec-tramites" class="page-section">
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title"><i class="fa-solid fa-box-archive"></i> Registro de Expedientes y Actuaciones</h3>
+            <button class="btn btn-primary" onclick="openModal('modal-tramite')"><i class="fa-solid fa-plus"></i> Caratular Expediente</button>
+          </div>
+
+          <div class="filter-bar">
+            <input type="text" id="search-tramite" class="form-input search-box" placeholder="Buscar por Nro., Titular, Asunto o Dependencia...">
+            <select id="filter-pilar-tramite" class="form-select" style="max-width:240px;">
+              <option value="">Todos los pilares</option>
+              <option value="Cuentas claras">Cuentas claras</option>
+              <option value="Salud">Salud</option>
+              <option value="Seguridad">Seguridad</option>
+              <option value="Educación">Educación</option>
+            </select>
+          </div>
+
+          <div class="table-responsive">
+            <table class="custom-table">
+              <thead>
+                <tr>
+                  <th>N° Expediente</th>
+                  <th>Fecha Ingreso</th>
+                  <th>Titular / Solicitante</th>
+                  <th>Asunto / Trámite</th>
+                  <th>Pilar</th>
+                  <th>Dependencia Custodia</th>
+                  <th>Estado</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="table-tramites-body">
+                <!-- JS Population -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- SECTION 3.5: PROYECTOS Y ADHESIONES -->
+      <section id="sec-proyectos" class="page-section">
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title"><i class="fa-solid fa-diagram-project"></i> Proyectos y Adhesiones Provinciales / Nacionales</h3>
+            <button class="btn btn-primary" onclick="openModal('modal-proyecto')"><i class="fa-solid fa-plus"></i> Registrar Proyecto / Adhesión</button>
+          </div>
+
+          <div class="filter-bar">
+            <input type="text" id="search-proyecto" class="form-input search-box" placeholder="Buscar por código, proyecto, organismo o responsable...">
+            <select id="filter-pilar-proyecto" class="form-select" style="max-width:220px;">
+              <option value="">Todos los pilares</option>
+              <option value="Cuentas claras">Cuentas claras</option>
+              <option value="Salud">Salud</option>
+              <option value="Seguridad">Seguridad</option>
+              <option value="Educación">Educación</option>
+            </select>
+            <select id="filter-estado-proyecto" class="form-select" style="max-width:220px;">
+              <option value="">Todos los estados</option>
+              <option value="Identificado">Identificado</option>
+              <option value="En evaluación">En evaluación</option>
+              <option value="Adhesión presentada">Adhesión presentada</option>
+              <option value="Aprobado">Aprobado</option>
+              <option value="En ejecución">En ejecución</option>
+              <option value="En rendición">En rendición</option>
+              <option value="Observado">Observado</option>
+              <option value="Cerrado">Cerrado</option>
+            </select>
+          </div>
+
+          <div class="table-responsive">
+            <table class="custom-table">
+              <thead>
+                <tr>
+                  <th>Código</th>
+                  <th>Pilar</th>
+                  <th>Proyecto / Adhesión</th>
+                  <th>Jurisdicción</th>
+                  <th>Responsable</th>
+                  <th>Avance</th>
+                  <th>Estado</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="table-proyectos-body">
+                <!-- JS Population -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- SECTION 4: ORDENAMIENTO TRIBUTARIO -->
+      <section id="sec-rentas" class="page-section">
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title"><i class="fa-solid fa-scale-balanced"></i> Ordenamiento Tributario y Rentas Municipal</h3>
+          </div>
+
+          <div class="grid-2" style="margin-bottom:1rem;">
+            <div style="background:var(--bg-dark); padding:1.5rem; border-radius:var(--radius-sm); border:1px solid var(--border-color);">
+              <h4><i class="fa-solid fa-user-shield"></i> Consulta del Titular Autenticado</h4>
+              <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">La situación tributaria individual es privada. La consulta requiere autenticación del titular o de un rol habilitado y queda registrada. No se permite búsqueda abierta por DNI.</p>
+              <div style="display:flex; gap:0.5rem;">
+                <input type="text" class="form-input" placeholder="Código de acceso del titular" disabled>
+                <button class="btn btn-primary" onclick="alert('La consulta individual requiere autenticación del titular o de un rol habilitado.\nEn esta demo usá «Ver comprobante de ejemplo» o solicitá acceso interno en el Padrón Unificado.')">Ingresar</button>
+              </div>
+              <button class="btn btn-outline" style="margin-top:0.75rem;" onclick="emitirComprobante('VE-0001')"><i class="fa-solid fa-file-invoice"></i> Ver comprobante de ejemplo</button>
+            </div>
+
+            <div style="background:var(--bg-dark); padding:1.5rem; border-radius:var(--radius-sm); border:1px solid var(--border-color);">
+              <h4><i class="fa-solid fa-handshake-simple"></i> Planes de Moratoria y Regularización</h4>
+              <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">Convenios normados para la regularización de obligaciones con facilidades previsibles.</p>
+              <button class="btn btn-accent"><i class="fa-solid fa-file-contract"></i> Simular Convenio</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- SECTION 4.5: PATRIMONIO E INVENTARIO MUNICIPAL -->
+      <section id="sec-patrimonio" class="page-section">
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title"><i class="fa-solid fa-truck-monster"></i> Inventario de Patrimonio y Parque Automotor</h3>
+            <button class="btn btn-primary" onclick="openModal('modal-patrimonio')"><i class="fa-solid fa-plus"></i> Registrar Bien / Vehículo</button>
+          </div>
+
+          <div class="grid-4" style="margin-bottom:1.5rem;">
+            <div class="stat-card">
+              <div>
+                <div class="stat-title">Flota / Parque Automotor</div>
+                <div class="stat-value">34 Unidades</div>
+                <div class="stat-trend positive"><i class="fa-solid fa-check"></i> 28 Operativas</div>
+              </div>
+              <div class="stat-icon-wrapper" style="background:var(--primary-light); color:var(--primary);">
+                <i class="fa-solid fa-truck"></i>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div>
+                <div class="stat-title">Inmuebles Municipales</div>
+                <div class="stat-value">18 Predios</div>
+                <div class="stat-trend positive"><i class="fa-solid fa-landmark"></i> Folio Catastral Registrado</div>
+              </div>
+              <div class="stat-icon-wrapper" style="background:var(--accent-light); color:var(--accent);">
+                <i class="fa-solid fa-building"></i>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div>
+                <div class="stat-title">Bienes Muebles Inventariados</div>
+                <div class="stat-value">1.420</div>
+                <div class="stat-trend positive"><i class="fa-solid fa-qrcode"></i> Etiquetado QR Único</div>
+              </div>
+              <div class="stat-icon-wrapper" style="background:rgba(14, 165, 233, 0.15); color:var(--secondary);">
+                <i class="fa-solid fa-barcode"></i>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div>
+                <div class="stat-title">Consumo Combustible Mes</div>
+                <div class="stat-value">4.850 Lts</div>
+                <div class="stat-trend warning"><i class="fa-solid fa-gas-pump"></i> Vales Auditados</div>
+              </div>
+              <div class="stat-icon-wrapper" style="background:rgba(239, 68, 68, 0.15); color:var(--danger);">
+                <i class="fa-solid fa-droplet"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="table-responsive">
+            <table class="custom-table">
+              <thead>
+                <tr>
+                  <th>Cod. Patrimonial</th>
+                  <th>Categoría</th>
+                  <th>Descripción / Dominio</th>
+                  <th>Dependencia Asignada</th>
+                  <th>Responsable de custodia (legajo)</th>
+                  <th>Estado Operativo</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="table-patrimonio-body">
+                <!-- JS Population -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- SECTION 5: INCIDENCIAS TERRITORIALES -->
+      <section id="sec-reclamos" class="page-section">
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title"><i class="fa-solid fa-map-location-dot"></i> Atención e Incidencias Territoriales</h3>
+            <button class="btn btn-primary" onclick="openModal('modal-reclamo')"><i class="fa-solid fa-plus"></i> Asentar Incidencia</button>
+          </div>
+
+          <div class="table-responsive">
+            <table class="custom-table">
+              <thead>
+                <tr>
+                  <th>N° Registro</th>
+                  <th>Fecha</th>
+                  <th>Barrio / Sector</th>
+                  <th>Categoría Urbana</th>
+                  <th>Detalle de Situación</th>
+                  <th>Estado</th>
+                  <th>Acción</th>
+                </tr>
+              </thead>
+              <tbody id="table-reclamos-body">
+                <!-- JS Population -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- SECTION 6: PADRÓN UNIFICADO DE VECINOS Y ESTABLECIMIENTOS -->
+      <section id="sec-contribuyentes" class="page-section">
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title"><i class="fa-solid fa-address-book"></i> Padrón Unificado de Vecinos y Establecimientos</h3>
+            <span class="badge badge-success"><i class="fa-solid fa-lock"></i> Privacidad por diseño</span>
+          </div>
+
+          <div class="privacy-banner">
+            <i class="fa-solid fa-shield-halved"></i>
+            <div>
+              <strong>Los datos personales y la situación tributaria individual son privados.</strong>
+              <p>Esta vista publica solo información agregada y registros seudonimizados (códigos VE / EST / ORG). No se exhiben nombres, DNI/CUIT, domicilios exactos, partidas ni montos de deuda. El acceso interno requiere rol habilitado, motivo y registro de auditoría. Marco: Ley 25.326 de Protección de Datos Personales y secreto fiscal.</p>
+            </div>
+          </div>
+
+          <div class="padron-stats" id="padron-stats">
+            <!-- JS Population -->
+          </div>
+
+          <div class="access-panel">
+            <div>
+              <h4><i class="fa-solid fa-user-lock"></i> Acceso interno a datos individuales</h4>
+              <p>En producción, solo los roles habilitados (Rentas, Auditoría interna, Concejo con competencia, Asesoría Legal) pueden consultar identidad, domicilio o montos. Cada consulta exige un motivo y queda en el registro inmutable de auditoría.</p>
+            </div>
+            <div class="access-actions">
+              <span id="padron-acceso-estado"></span>
+              <button class="btn btn-primary" onclick="solicitarAccesoInterno()"><i class="fa-solid fa-key"></i> Solicitar acceso</button>
+              <button class="btn btn-outline" onclick="cerrarAccesoInterno()"><i class="fa-solid fa-lock"></i> Cerrar acceso</button>
+            </div>
+          </div>
+
+          <div class="filter-bar">
+            <input type="text" id="search-padron" class="form-input search-box" placeholder="Buscar por código, zona, tipo o rubro...">
+            <select id="filter-tipo-padron" class="form-select" style="max-width:220px;">
+              <option value="">Todos los tipos</option>
+              <option value="Vecino">Vecinos</option>
+              <option value="Comercio">Comercios</option>
+              <option value="Educación">Educación</option>
+              <option value="Salud">Salud</option>
+              <option value="Organización">Organizaciones</option>
+            </select>
+            <select id="filter-estado-padron" class="form-select" style="max-width:220px;">
+              <option value="">Todas las situaciones</option>
+              <option value="Al día">Al día</option>
+              <option value="Regularización">En regularización</option>
+              <option value="Vencido">Vencido</option>
+            </select>
+          </div>
+
+          <div class="table-responsive">
+            <table class="custom-table">
+              <thead>
+                <tr>
+                  <th>Código seudónimo</th>
+                  <th>Tipo</th>
+                  <th>Zona</th>
+                  <th>Categoría / Rubro</th>
+                  <th>Situación</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="table-padron-body">
+                <!-- JS Population -->
+              </tbody>
+            </table>
+          </div>
+
+          <h4 class="section-subtitle"><i class="fa-solid fa-clipboard-list"></i> Auditoría de accesos de esta sesión</h4>
+          <p class="muted-note" style="margin-top:0;"><i class="fa-solid fa-circle-info"></i> En producción, el registro de auditoría es de acceso restringido para Auditoría interna y los órganos de control. Aquí se muestra como simulación para hacer visible la trazabilidad.</p>
+          <div class="table-responsive">
+            <table class="custom-table">
+              <thead>
+                <tr>
+                  <th>Fecha y hora</th>
+                  <th>Rol</th>
+                  <th>Motivo</th>
+                  <th>Registros</th>
+                  <th>Resultado</th>
+                </tr>
+              </thead>
+              <tbody id="auditoria-padron-body">
+                <!-- JS Population -->
+              </tbody>
+            </table>
+          </div>
+
+          <p class="muted-note"><i class="fa-solid fa-circle-info"></i> La demo no contiene datos personales reales ni importes. En producción, la base del padrón permanece en el servidor municipal: el navegador solo recibe los campos habilitados para el rol autenticado.</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+
+<!-- MODAL: CARATULAR EXPEDIENTE -->
+<div class="modal-overlay" id="modal-tramite">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h3><i class="fa-solid fa-folder-plus" style="color:var(--primary);"></i> Caratular Expediente Municipal</h3>
+      <button class="modal-close">&times;</button>
+    </div>
+    <form id="form-nuevo-tramite">
+      <div class="privacy-inline">
+        <i class="fa-solid fa-shield-halved"></i>
+        No ingresar datos personales reales. La demo pública no persiste información y el documento se almacena enmascarado.
+      </div>
+      <div class="form-group">
+        <label class="form-label">Titular / Solicitante</label>
+        <input type="text" id="input-ciudadano" class="form-input" required placeholder="Identidad reservada o dependencia (ej.: Secretaría de Salud)">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Pilar Estratégico</label>
+        <select id="select-pilar-tramite" class="form-select">
+          <option value="Cuentas claras">Cuentas claras</option>
+          <option value="Salud">Salud</option>
+          <option value="Seguridad">Seguridad</option>
+          <option value="Educación">Educación</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Asunto / Tipo de Actuación</label>
+        <select id="select-tipo-tramite" class="form-select">
+          <option value="Habilitación Comercial">Habilitación Comercial</option>
+          <option value="Plano de Mensura / Edificación">Plano de Mensura / Edificación</option>
+          <option value="Licencia de Conducir">Licencia de Conducir</option>
+          <option value="Exención de Tasa">Exención de Tasa</option>
+          <option value="Nota / Petitorio General">Nota / Petitorio General</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Dependencia de Custodia / Destino</label>
+        <select id="select-area-destino" class="form-select">
+          <option value="Comercio e Inspección General">Comercio e Inspección General</option>
+          <option value="Obras Privadas y Catastro">Obras Privadas y Catastro</option>
+          <option value="Rentas Municipal">Rentas Municipal</option>
+          <option value="Tránsito y Seguridad Vial">Tránsito y Seguridad Vial</option>
+          <option value="Secretaría General">Secretaría General</option>
+        </select>
+      </div>
+      <div style="display:flex; justify-content:flex-end; gap:0.5rem; margin-top:1.5rem;">
+        <button type="button" class="btn btn-outline modal-close">Cancelar</button>
+        <button type="submit" class="btn btn-primary">Caratular e Ingresar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+<!-- MODAL: REGISTRAR PROYECTO / ADHESIÓN -->
+<div class="modal-overlay" id="modal-proyecto">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h3><i class="fa-solid fa-diagram-project" style="color:var(--secondary);"></i> Registrar Proyecto / Adhesión</h3>
+      <button class="modal-close">&times;</button>
+    </div>
+    <form id="form-nuevo-proyecto">
+      <div class="form-group">
+        <label class="form-label">Pilar Estratégico</label>
+        <select id="select-pilar-proyecto" class="form-select">
+          <option value="Cuentas claras">Cuentas claras</option>
+          <option value="Salud">Salud</option>
+          <option value="Seguridad">Seguridad</option>
+          <option value="Educación">Educación</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Nombre del Proyecto / Adhesión</label>
+        <input type="text" id="input-nombre-proyecto" class="form-input" required placeholder="Ej: Adhesión al Programa Provincial de Salud Territorial">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Jurisdicción</label>
+        <select id="select-jurisdiccion-proyecto" class="form-select">
+          <option value="Provincial">Provincial</option>
+          <option value="Nacional">Nacional</option>
+          <option value="Provisional">Provisional</option>
+          <option value="Municipal">Municipal</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Organismo / Contraparte</label>
+        <input type="text" id="input-organismo-proyecto" class="form-input" required placeholder="Ej: Ministerio de Salud de Misiones">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Responsable Municipal</label>
+        <input type="text" id="input-responsable-proyecto" class="form-input" required placeholder="Ej: Secretaría de Salud">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Estado</label>
+        <select id="select-estado-proyecto" class="form-select">
+          <option value="Identificado">Identificado</option>
+          <option value="En evaluación">En evaluación</option>
+          <option value="Adhesión presentada">Adhesión presentada</option>
+          <option value="Aprobado">Aprobado</option>
+          <option value="En ejecución">En ejecución</option>
+          <option value="En rendición">En rendición</option>
+          <option value="Observado">Observado</option>
+          <option value="Cerrado">Cerrado</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Avance (%)</label>
+        <input type="number" id="input-avance-proyecto" class="form-input" min="0" max="100" value="0" required>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Detalle / Observaciones</label>
+        <textarea id="input-detalle-proyecto" class="form-textarea" rows="3" placeholder="Requisitos, hitos, rendición o documentación pendiente..."></textarea>
+      </div>
+      <div style="display:flex; justify-content:flex-end; gap:0.5rem; margin-top:1.5rem;">
+        <button type="button" class="btn btn-outline modal-close">Cancelar</button>
+        <button type="submit" class="btn btn-primary">Registrar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+<!-- MODAL: ASENTAR INCIDENCIA -->
+<div class="modal-overlay" id="modal-reclamo">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h3><i class="fa-solid fa-pen-to-square" style="color:var(--secondary);"></i> Asentar Incidencia Territorial</h3>
+      <button class="modal-close">&times;</button>
+    </div>
+    <form id="form-nuevo-reclamo">
+      <div class="form-group">
+        <label class="form-label">Barrio / Sector de Jardín América</label>
+        <input type="text" id="input-barrio" class="form-input" required placeholder="Ej: Barrio Lomas del Paraná / Centro / 130 Viviendas">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Categoría de Infraestructura / Servicio</label>
+        <select id="select-tipo-reclamo" class="form-select">
+          <option value="Alumbrado Público">Alumbrado Público</option>
+          <option value="Conservación de Vía Pública">Conservación de Vía Pública</option>
+          <option value="Mantenimiento Espacios Verdes">Mantenimiento Espacios Verdes</option>
+          <option value="Recolección de Residuos">Recolección de Residuos</option>
+          <option value="Inspección General">Inspección General</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Descripción Precisa y Ubicación</label>
+        <textarea id="input-detalle-reclamo" class="form-textarea" rows="3" required placeholder="Describa la situación y la localización exacta..."></textarea>
+      </div>
+      <div style="display:flex; justify-content:flex-end; gap:0.5rem; margin-top:1.5rem;">
+        <button type="button" class="btn btn-outline modal-close">Cancelar</button>
+        <button type="submit" class="btn btn-primary">Asentar Incidencia</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- MODAL: REGISTRAR BIEN PATRIMONIAL -->
+<div class="modal-overlay" id="modal-patrimonio">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h3><i class="fa-solid fa-barcode" style="color:var(--primary);"></i> Registrar Bien Patrimonial / Vehículo</h3>
+      <button class="modal-close">&times;</button>
+    </div>
+    <form id="form-nuevo-patrimonio">
+      <div class="form-group">
+        <label class="form-label">Categoría del Bien</label>
+        <select id="select-categoria-patrimonio" class="form-select">
+          <option value="Parque Automotor / Maquinaria">Parque Automotor / Maquinaria</option>
+          <option value="Bien Inmueble Municipal">Bien Inmueble Municipal</option>
+          <option value="Equipamiento Informático / Oficina">Equipamiento Informático / Oficina</option>
+          <option value="Herramientas y Maquinaria Menor">Herramientas y Maquinaria Menor</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Descripción / Marca / Dominio</label>
+        <input type="text" id="input-descripcion-patrimonio" class="form-input" required placeholder="Ej: Motoniveladora Caterpillar / Dominio AB-123-CD">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Dependencia Asignada</label>
+        <select id="select-dependencia-patrimonio" class="form-select">
+          <option value="Corralón Municipal y Obras Públicas">Corralón Municipal y Obras Públicas</option>
+          <option value="Secretaría General e Intendencia">Secretaría General e Intendencia</option>
+          <option value="Tránsito y Seguridad Vial">Tránsito y Seguridad Vial</option>
+          <option value="Centro Cultural y Deportes">Centro Cultural y Deportes</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Legajo del Responsable de Custodia</label>
+        <input type="text" id="input-custodio-patrimonio" class="form-input" required placeholder="Ej: Legajo 1042">
+      </div>
+      <div style="display:flex; justify-content:flex-end; gap:0.5rem; margin-top:1.5rem;">
+        <button type="button" class="btn btn-outline modal-close">Cancelar</button>
+        <button type="submit" class="btn btn-primary">Registrar e Inventariar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- MODAL: ACCESO INTERNO AL PADRÓN -->
+<div class="modal-overlay" id="modal-acceso-interno">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h3><i class="fa-solid fa-user-lock" style="color:var(--accent);"></i> Acceso Interno a Datos Individuales</h3>
+      <button class="modal-close">&times;</button>
+    </div>
+    <form id="form-acceso-interno">
+      <div class="privacy-inline">
+        <i class="fa-solid fa-triangle-exclamation"></i>
+        Acceso simulado con fines demostrativos. En producción exige autenticación, rol habilitado y queda en el registro inmutable de auditoría. La demo no contiene identidades ni montos reales.
+      </div>
+      <div class="form-group">
+        <label class="form-label">Rol solicitante</label>
+        <select id="select-rol-acceso" class="form-select" required>
+          <option value="Rentas">Rentas — consulta de obligaciones</option>
+          <option value="Auditoría interna">Auditoría interna — control</option>
+          <option value="Concejo Deliberante">Concejo Deliberante — control político</option>
+          <option value="Asesoría Legal">Asesoría Legal — dictamen</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Motivo de la consulta</label>
+        <textarea id="input-motivo-acceso" class="form-input" rows="3" required placeholder="Ej.: verificación de plan de regularización"></textarea>
+      </div>
+      <div style="display:flex; justify-content:flex-end; gap:0.5rem; margin-top:1.5rem;">
+        <button type="button" class="btn btn-outline" onclick="closeModal('modal-acceso-interno')">Cancelar</button>
+        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-key"></i> Habilitar acceso simulado</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
