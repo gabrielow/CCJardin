@@ -2,6 +2,8 @@
 **Municipalidad de Jardín América, Provincia de Misiones, Argentina**
 **Sistema de Ordenamiento y Gestión Municipal (ControlMuni)**
 
+> **Estado:** análisis de viabilidad conceptual. No es un pliego, una ordenanza ni una decisión de contratación; requiere validación legal, presupuestaria, técnica y de capacidad local.
+
 ---
 
 ## 1. Planteamiento de la Propuesta Estratégica
@@ -71,11 +73,11 @@ Para garantizar el equilibrio entre la previsibilidad presupuestaria y la capaci
 - **Cronograma de Licitaciones:** Publicación anticipada del calendario de concursos y licitaciones, permitiendo a las Pymes locales planificar su personal e insumos.
 
 ### 5.2. Protocolo de Flexibilidad Reactiva para Emergencias e Imprevistos
-- **Fondo de Reserva de Contingencia Urbana:** Reserva presupuestaria contingente (entre el 5% y 10% del presupuesto de obras) asignada a la atención exclusiva de imprevistos climáticos o emergencias de infraestructura (desbordes de arroyos, rotura de alcantarillas/puentes, temporales).
+- **Fondo de Reserva de Contingencia Urbana:** Reserva presupuestaria contingente (entre el 5% y 10% del presupuesto de obras, sujeta a aprobación por ordenanza y a disponibilidad financiera) asignada a la atención exclusiva de imprevistos climáticos o emergencias de infraestructura (desbordes de arroyos, rotura de alcantarillas/puentes, temporales).
 - **Mecanismo de Despacho Inmediato:** 
   1. *Emergencia Menor:* Activación de cuadrillas municipales de respuesta rápida para contención inicial.
-  2. *Emergencia Mayor / Infraestructura:* Contratación directa de emergencia normada con cotejo inmediato de precios entre 3 contratistas locales homologados para iniciar trabajos en menos de 24 horas.
-- **Reasignación Presupuestaria Reglamentada:** Modificación de partidas de gasto mediante decreto del Ejecutivo informando al Deliberante, garantizando agilidad sin vulnerar la legalidad contable.
+  2. *Emergencia Mayor / Infraestructura:* Contratación directa de emergencia conforme al régimen de contrataciones vigente y a la declaración formal de emergencia, con cotejo de precios entre contratistas locales homologados y plazo de inicio sujeto a la norma aplicable.
+- **Reasignación Presupuestaria Reglamentada:** Modificación de partidas de gasto mediante decreto del Ejecutivo informando al Deliberante, con intervención de los órganos de control y conforme a la legalidad presupuestaria y contable vigente.
 
 ---
 

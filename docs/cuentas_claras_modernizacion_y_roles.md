@@ -2,6 +2,8 @@
 **Municipalidad de Jardín América, Provincia de Misiones, Argentina**
 **Pilar 1 — Cuentas claras**
 
+> **Estado:** documento de visión y propuesta en desarrollo. El catálogo de roles, la matriz RACI y las fases son un **modelo de diseño**, no designaciones ni plazos aprobados. No hay personas asignadas, canales definidos, normativa local validada ni capacidad operativa confirmada.
+
 ---
 
 ## 1. Propósito y alcance
@@ -14,6 +16,8 @@ Este documento ordena el pilar **Cuentas claras** como un modelo de gestión, no
 - cómo se separan las funciones para evitar concentración de poder;
 - qué estrategia de optimización se aplica;
 - cómo se implementa en ControlMuni y en la normativa municipal.
+
+**Aclaración de alcance:** **“Cuentas claras es más que software; es reestructuración del sistema de gestión municipal”**. Implica reconstruir el organigrama y los roles, rediseñar procesos y circuitos, optimizar recursos y aprovechar nuevas tecnologías como **apoyo** a esa reforma. La digitalización sin cambios organizativos solo acelera el desorden.
 
 El documento trabaja con un **modelo estándar de organización**, sujeto a validación con el organigrama y las ordenanzas vigentes. No usa nombres propios ni contenido partidario, conforme a la [guía de redacción](guia_de_redaccion_del_proyecto.md).
 
@@ -28,7 +32,7 @@ La documentación disponible tiene procesos, principios y objetivos, pero **no t
 La propuesta se resume en cinco definiciones:
 
 1. **Tres cadenas:** ingresos, gastos y patrimonio.
-2. **Cuatro controles:** interno, externo, político y ciudadano.
+2. **Cuatro controles:** interno, externo, político y social.
 3. **Separación de funciones:** quien autoriza no paga, quien paga no registra, quien registra no controla.
 4. **Un mapa de roles:** Ejecutivo (dirección, administración, control, operación) y Legislativo (sanción, presupuesto, control político).
 5. **Un plan por fases:** transición, primeros 100 días, año 1 y consolidación.
@@ -54,7 +58,7 @@ El resultado esperado es que cada peso, cada expediente y cada bien tenga **un r
 | **Interno** | Contaduría, Tesorería y Auditoría Interna | Legalidad, imputación, conciliación y consistencia |
 | **Externo** | Tribunal de Cuentas (HTCM) y auditoría independiente | Rendición de cuentas y cumplimiento normativo |
 | **Político** | Concejo Deliberante | Presupuesto, ordenanzas, ejecución y pedidos de informe |
-| **Ciudadano** | Vecinos, contribuyentes y organizaciones | Publicación, acceso a la información y control social |
+| **Control social** | Personas y organizaciones con obligaciones municipales y otras organizaciones | Publicación, acceso a la información y control social |
 
 ### 3.3. Las cinco reglas de oro
 
@@ -62,7 +66,7 @@ El resultado esperado es que cada peso, cada expediente y cada bien tenga **un r
 2. **Trazabilidad:** todo acto deja huella de usuario, fecha y fundamento.
 3. **Separación:** autorización, registro, pago y control en manos distintas.
 4. **Fuente única:** un dato se carga una vez y se reutiliza.
-5. **Publicidad por defecto, privacidad por excepción:** se publica lo institucional; se protege lo personal.
+5. **Privacidad por defecto, publicación de datos personales por excepción:** la información institucional se publica conforme a las obligaciones de transparencia; los datos personales y sensibles se protegen y solo se publican con autorización o mandato legal, previa ofuscación/anonimización.
 
 ---
 
@@ -110,12 +114,14 @@ El resultado esperado es que cada peso, cada expediente y cada bien tenga **un r
 - **Pilares:** los cuatro ejes estratégicos (Cuentas claras, Salud, Seguridad, Educación).
 - **Principios rectores:** orden, determinismo, eficiencia, preservación, soberanía, neutralidad.
 - **Cadenas:** ingresos, gastos y patrimonio.
-- **Controles:** interno, externo, político y ciudadano.
+- **Controles:** interno, externo, político y social.
 - **Roles:** dirección, administración, control, operación y representación.
 
 ---
 
-## 5. Arquitectura de gobierno
+## 5. Arquitectura de gobierno propuesta
+
+> Los roles de esta sección son **funciones a diseñar y validar**. No representan cargos ocupados ni designaciones vigentes.
 
 ### 5.1. Ejecutivo y Legislativo: funciones distintas
 
@@ -125,7 +131,7 @@ El resultado esperado es que cada peso, cada expediente y cada bien tenga **un r
 | **Instrumento** | Decretos, resoluciones, actos administrativos | Ordenanzas, resoluciones, pedidos de informe |
 | **Responsabilidad** | Gestión y rendición | Sanción y control político |
 | **Límite** | No puede crear obligaciones sin norma | No puede administrar ni ejecutar |
-| **Relación con el vecino** | Presta servicios y cobra tasas | Representa y controla |
+| **Relación con la ciudadanía** | Presta servicios y cobra tasas | Representa y controla |
 
 **Regla de equilibrio:** el Ejecutivo propone y ejecuta; el Legislativo sanciona y controla; la auditoría verifica; la ciudadanía accede.
 
@@ -145,7 +151,7 @@ El resultado esperado es que cada peso, cada expediente y cada bien tenga **un r
 | Control | **Auditoría Interna** | Control preventivo y posterior | Intendente |
 | Control | **Asesoría Legal** | Juridicidad de los actos | Intendente |
 | Operación | **Mesa de Entradas** | Carátula, pases y archivo | Secretaría General |
-| Operación | **Atención al Vecino** | Turnos, consultas y reclamos | Secretaría General |
+| Operación | **Atención a la Ciudadanía** | Turnos, consultas y reclamos | Secretaría General |
 | Operación | **Responsables de área** | Ejecución y carga de datos | Secretaría correspondiente |
 
 > La denominación exacta de las secretarías debe validarse con el organigrama vigente. El modelo distingue funciones, no nombres.
@@ -213,7 +219,7 @@ El resultado esperado es que cada peso, cada expediente y cada bien tenga **un r
 | Rol | Misión | Decide | Controla / rinde | Módulo ControlMuni | Indicador |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Intendente** | Conducir la gestión y rendir cuentas | Prioridades, decretos, remisión de proyectos | Auditorías, balances, cumplimiento del plan | Pilares y Control de Gestión | Plan de gobierno cumplido y rendición en plazo |
-| **Secretaría General** | Coordinar la administración, el registro y la atención ciudadana | Derivaciones y prioridades administrativas | Trazabilidad de expedientes y plazos | Expedientes y Atención al Vecino | Expedientes derivados en plazo |
+| **Secretaría General** | Coordinar la administración, el registro y la atención ciudadana | Derivaciones y prioridades administrativas | Trazabilidad de expedientes y plazos | Expedientes y Atención a la Ciudadanía | Expedientes derivados en plazo |
 | **Secretaría de Hacienda** | Ser autoridad de aplicación del presupuesto | Imputación, compromiso, orden de pago y balances | Ejecución presupuestaria y circuito del gasto | Administración Financiera | Gasto con circuito completo |
 | **Contaduría General** | Registrar y controlar la legalidad contable | Imputación contable y ajustes | Balances, conciliación y consistencia | Finanzas | Diferencias contables = 0 |
 | **Tesorería** | Custodiar fondos y ejecutar pagos | Pagos conformes a la orden | Conciliación bancaria y caja | Finanzas | Conciliación diaria |
@@ -227,7 +233,7 @@ El resultado esperado es que cada peso, cada expediente y cada bien tenga **un r
 | **Auditoría Interna** | Controlar antes, durante y después | Observaciones y seguimiento | Cumplimiento y cierre de observaciones | Auditoría | Observaciones cerradas |
 | **Asesoría Legal** | Resguardar la juridicidad | Dictamen de legalidad | Actos observados | Expedientes | Actos sin observación legal |
 | **Mesa de Entradas** | Registrar y derivar actuaciones | Derivación y archivo | Pases confirmados | Expedientes | Expedientes con trazabilidad completa |
-| **Atención al Vecino** | Atender consultas, turnos y reclamos | Respuesta de primer nivel | Satisfacción y tiempos | Portal e Incidencias | Tiempo de respuesta |
+| **Atención a la Ciudadanía** | Atender consultas, turnos y reclamos | Respuesta de primer nivel | Satisfacción y tiempos | Portal e Incidencias | Tiempo de respuesta |
 
 ### 6.2. Legislativo
 
@@ -298,7 +304,7 @@ El resultado esperado es que cada peso, cada expediente y cada bien tenga **un r
 ### 8.3. Optimización por rol
 
 - **Intendente:** pasar de la urgencia a la planificación; recibir tableros, no planillas.
-- **Hacienda:** pasar del registro tardío al control en tiempo real.
+- **Hacienda:** pasar del registro tardío al control con información actualizada y trazable.
 - **Contaduría:** pasar de la conciliación manual al cierre automatizado.
 - **Tesorería:** pasar del pago discrecional al pago programado.
 - **Compras:** pasar de la compra directa a la competencia trazable.
@@ -313,6 +319,8 @@ El resultado esperado es que cada peso, cada expediente y cada bien tenga **un r
 ---
 
 ## 9. Plan de implementación
+
+> **Estado de las capacidades:** las acciones de este plan describen el **estado objetivo** y los plazos son referenciales, sujetos a decisión institucional y disponibilidad de recursos. **No hay personas designadas ni plazos aprobados.** El prototipo actual es estático: no implementa backend, RBAC ni auditoría real. Toda mención a portal, tablero, QR o analítica/IA debe presentarse con etiqueta **vigente / en implementación / previsto** hasta verificarlo.
 
 ### Fase 0 — Ordenar y habilitar (0 a 60 días)
 
@@ -357,7 +365,7 @@ El resultado esperado es que cada peso, cada expediente y cada bien tenga **un r
 | Reestructurar el organigrama por procesos | Organigrama aprobado | Intendente y RRHH |
 | Definir perfiles y capacitación | Plan de formación | RRHH |
 | Medir indicadores por rol y por cadena | Tablero de desempeño | Hacienda |
-| Aplicar analítica e IA sobre datos abiertos | Informe de mejoras | Sistemas y Hacienda |
+| Aplicar analítica e IA sobre datos agregados o entornos controlados, con revisión humana y sin entrenar con datos personales | Informe de mejoras | Sistemas y Hacienda |
 | Diseñar la interoperabilidad provincial | Convenios y conectores | Sistemas |
 
 **Criterio de avance:** mejoras medibles en tiempos, cobrabilidad y control del gasto.
@@ -422,7 +430,7 @@ Cada rol del catálogo tiene un indicador principal asociado. La evaluación deb
 | **Compras** | Compras y comisión evaluadora | Proveedores y licitaciones |
 | **Rentas** | Rentas y Tesorería | Padrón, liquidación y cobro |
 | **Patrimonio** | Patrimonio y áreas usuarias | Inventario y custodios |
-| **Incidencias** | Atención al Vecino y cuadrillas | Reclamos y resolución |
+| **Incidencias** | Atención a la Ciudadanía y cuadrillas | Reclamos y resolución |
 | **Proyectos y Adhesiones** | Responsables de pilar | Programas y convenios |
 | **Pilares** | Intendente y Secretarios | Avance por pilar |
 
@@ -439,7 +447,7 @@ Cada rol del catálogo tiene un indicador principal asociado. La evaluación deb
 | **Patrimonio** | Inventario y custodios | No compra |
 | **Auditor** | Lectura y observaciones | No modifica registros |
 | **Concejal** | Consulta y pedidos de informe | No administra |
-| **Ciudadano** | Portal público | Solo datos públicos |
+| **Ciudadanía** | Portal público | Solo datos públicos |
 
 ### 12.3. Requisitos técnicos
 
@@ -506,7 +514,7 @@ Cada rol del catálogo tiene un indicador principal asociado. La evaluación deb
 4. [ ] Presupuesto vigente y clasificador de partidas.
 5. [ ] Circuito real del gasto y firmas intervinientes.
 6. [ ] Listado de cuentas bancarias y cajas.
-7. [ ] Padrón catastral, comercial y de contribuyentes.
+7. [ ] Padrón catastral, comercial y de personas con obligaciones tributarias municipales.
 8. [ ] Inventario de bienes muebles e inmuebles.
 9. [ ] Parque automotor y vales de combustible.
 10. [ ] Trámites más frecuentes y tiempos promedio.

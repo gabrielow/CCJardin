@@ -7,6 +7,8 @@
 ## Introducción
 Para analizar el estado actual de la Municipalidad de Jardín América y diseñar la estrategia de estandarización y estructuración procedimental, es necesario recopilar datos precisos organizados en **6 Ejes Diagnósticos Clave**.
 
+> **Uso previsto:** esta guía es el punto de partida de la **Fase 0 — Diagnóstico y viabilidad**. No supone que existan organigrama validado, normativa relevada, canales definidos ni roles asignados: la ausencia o dispersión de esa información también es un hallazgo que debe registrarse. El proyecto se encuentra en desarrollo y esta guía no constituye un plan aprobado.
+
 ---
 
 ## 🏛️ EJE 1: Marco Institucional, Normativo y Organizacional
@@ -38,7 +40,7 @@ Para analizar el estado actual de la Municipalidad de Jardín América y diseña
 | **Padrón Catastral Inmobiliario** | Cantidad de partidas (urbanas, periurbanas, rurales), estado de subdivisión y titularidades. |
 | **Padrón de Comercios e Industrias** | Registro de locales habilitados, categorías de actividad, estado de inspección y morosidad. |
 | **Cajas Recaudadoras y Cuentas Bancarias** | Mapeo de cajas físicas, cuentas bancarias oficiales y pasarelas de cobro electrónico. |
-| **Índice de Cobrabilidad y Morosidad** | Diseñar esquemas de planes de pago, moratorias previsibles y bonificaciones al buen contribuyente. |
+| **Índice de Cobrabilidad y Morosidad** | Diseñar esquemas de planes de pago, moratorias previsibles y bonificaciones para quienes cumplan oportunamente sus obligaciones municipales. |
 
 ---
 
@@ -81,8 +83,8 @@ Para analizar el estado actual de la Municipalidad de Jardín América y diseña
 2. [ ] Copia de las Ordenanzas Tributaria y Tarifaria del período vigente.
 3. [ ] Copia del Presupuesto Municipal Vigente y Clasificador de Partidas.
 4. [ ] Listado de cuentas bancarias municipales y cajas de recaudación.
-5. [ ] Listado de los 10 trámites más frecuentes ingresados por vecinos.
-6. [ ] Inventario catastral de inmuebles, comercios y padrón de contribuyentes.
+5. [ ] Listado de los 10 trámites más frecuentes ingresados por la ciudadanía.
+6. [ ] Inventario catastral de inmuebles, comercios y padrón de personas con obligaciones tributarias municipales.
 7. [ ] Inventario del Parque Automotor, Maquinaria Vial y vales de combustible.
 8. [ ] Inventario de bienes muebles etiquetados y responsables de custodia.
 9. [ ] Relevamiento del parque informático y conexiones de red de la Municipalidad.

@@ -19,7 +19,7 @@ Su objetivo es asegurar que la producción documental mantenga una postura sobri
   - *Incorrecto (Meta-lenguaje):* "Eliminación de jerga efímera en favor de la estandarización procedimental."
   - *Correcto (Contenido Directo):* "El sistema se fundamenta en la estandarización procedimental, la previsibilidad de los trámites y la soberanía de los datos."
   - *Incorrecto:* "Se sustituye el uso de carteles por notificaciones virtuales."
-  - *Correcto:* "Toda la difusión institucional y notificación de actuaciones se realiza exclusivamente a través de los portales virtuales y canales electrónicos oficiales."
+  - *Correcto:* "La difusión institucional y las notificaciones de actuaciones se realizan principalmente a través de los canales oficiales, con los respaldos y las publicaciones que exija la normativa aplicable."
 
 ### 2.2. Impersonalidad del Estado y Neutralidad Institucional
 * **Sujeto Gramatical:** El sujeto de la redacción es la **Municipalidad de Jardín América**, la **Administración Pública Municipal** o el **Sistema ControlMuni**.
@@ -37,8 +37,14 @@ Su objetivo es asegurar que la producción documental mantenga una postura sobri
   - *Correcto (Concepto Estratégico):* "Soberanía de datos mediante almacenamiento relacional independiente y formatos abiertos e interoperables de archivo."
 
 ### 2.5. Estructura y Claridad de la Información
-* **Desglose Analítico:** Uso de tablas, viñetas y diagramas claros para facilitar la lectura por parte de las autoridades y los ciudadanos.
+* **Desglose Analítico:** Uso de tablas, viñetas y diagramas claros para facilitar la lectura por parte de las autoridades y la ciudadanía.
 * **Precisión Técnica y Legitimidad:** Utilizar terminología del derecho administrativo, la ciencia contable y la ingeniería de procesos (ej: *Reserva Preventiva*, *Compromiso*, *Devengado*, *Orden de Pago*, *Trazabilidad Registral*, *Dominio Catastral*).
+
+### 2.6. Mensaje oficial del pilar Cuentas claras
+* **Fórmula aprobada:** “Cuentas claras es más que software; es reestructuración del sistema de gestión municipal”.
+* **Aclaración obligatoria:** abarca organigrama, procesos, roles, optimización de recursos y nuevas tecnologías como apoyo.
+* **Uso:** no se reemplaza por “digitalización”, “modernización digital” o “sistema informático” como descripción completa del pilar.
+* **Estado del proyecto:** toda pieza debe distinguir entre visión/propuesta en desarrollo e implementación vigente. No se anuncian roles, canales o plazos no validados.
 
 ---
 
@@ -49,6 +55,6 @@ Su objetivo es asegurar que la producción documental mantenga una postura sobri
 | "Eliminación de jerga efímera..." | "El marco institucional se rige por..." |
 | "Formatos PostgreSQL, PDF/A, JSON..." | "Formatos abiertos e interoperables de almacenamiento y archivo..." |
 | "Cambio del término X por Y..." | "La estandarización procedimental contempla..." |
-| "En lugar de usar carteles físicos se..." | "Toda difusión se canaliza por el Portal Virtual Institucional..." |
+| "En lugar de usar carteles físicos se..." | "La difusión se canaliza principalmente por los canales oficiales, con las excepciones que exija la normativa..." |
 | "Modernización y tecnología de punta..." | "Integridad del registro digital y soberanía de los datos..." |
 | "Gestión del Intendente [Nombre]..." | "Municipalidad de Jardín América..." |

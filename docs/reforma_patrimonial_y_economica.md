@@ -2,6 +2,8 @@
 **Municipalidad de Jardín América, Provincia de Misiones, Argentina**
 **Sistema de Ordenamiento y Gestión Municipal (ControlMuni)**
 
+> **Estado:** propuesta de reforma en desarrollo. Requiere diagnóstico, validación legal y contable, adecuación normativa y asignación de responsables antes de considerarse un plan de implementación.
+
 ---
 
 ## Introducción y Fundamento Institucional
@@ -14,7 +16,7 @@ Esta reforma establece la estructura sistemática para el ordenamiento de los in
 
 ## 🏗️ EJE ESPECIAL: TRANSPARENCIA Y DESGLOSE DE COSTO REAL EN OBRA PÚBLICA
 
-> *"Tan importante como ejecutar una obra pública es explicar con absoluta claridad y precisión al vecino el costo real en materiales y logística necesarios para concretarla."*
+> *"Tan importante como ejecutar una obra pública es explicar con absoluta claridad y precisión a la comunidad el costo real en materiales y logística necesarios para concretarla."*
 
 En la administración del patrimonio común, la obra pública (empedrado, asfalto, cordón cuneta, iluminación LED, puentes, plazas) no debe ser una cifra global opaca. Toda obra ejecutada por la Municipalidad de Jardín América dispondrá de una **Ficha Pública de Desglose Analítico de Costo Real**, compuesta por tres componentes obligatorios:
 
@@ -40,16 +42,16 @@ En la administración del patrimonio común, la obra pública (empedrado, asfalt
 ### 4. Transparencia Abierta, Notificación Virtual y Prohibición del Uso de Recursos Públicos para Promoción
 - **Prohibición Estricta del Uso de Recursos Municipales para Promoción:** Queda **estrictamente prohibida la utilización de cualquier recurso público municipal** (fondos públicos, presupuesto, personal, vehículos, maquinaria, insumos, infraestructura informática, portales o pautas publicitarias) para realizar propaganda o promoción personal, política o partidaria de cualquier funcionario o tercero.
 - **Impersonalidad del Estado:** La gestión pública pertenece de forma inalterable a la institución municipal y a la comunidad de Jardín América. Se prohíbe el uso de nombres propios, rostros, imágenes, firmas promocionales, logos o marcas personales de funcionarios en cualquier bien público, obra, documento o medio institucional.
-- **Publicación Virtual Abierta:** Se prohíbe el gasto en cartelería física, impresiones o publicidad que impliquen erogaciones innecesarias. Toda la información y fichas de desglose analítico de costo real de obra pública se difundirán exclusivamente a través del Portal Virtual Institucional neutro.
+- **Publicación Virtual Abierta:** Se limita el gasto en cartelería física, impresiones o publicidad que impliquen erogaciones innecesarias, con excepción de las publicaciones o señalizaciones exigidas por la normativa. La información y las fichas de desglose analítico de costo real de obra pública se difunden principalmente a través del Portal Virtual Institucional neutro, con canales alternativos para personas sin conectividad.
 - **Notificaciones Digitales sin Papel:** Las comunicaciones oficiales se realizarán mediante medios virtuales (portal de autogestión y notificaciones electrónicas), optimizando recursos y evitando el gasto de papel e imprenta.
-- **Rendición a la Comunidad:** Explicar virtualmente cómo el pago de la Tasa Inmobiliaria y de Servicios Urbanos de los vecinos del barrio se transformó directamente en insumos y horas de maquinaria para la concreción del proyecto.
+- **Rendición a la Comunidad:** Explicar virtualmente cómo el pago de la Tasa Inmobiliaria y de Servicios Urbanos de la comunidad del barrio se transformó directamente en insumos y horas de maquinaria para la concreción del proyecto.
 
 ---
 
 ## 🏛️ EJE I: GESTIÓN INTEGRADA DE INGRESOS MUNICIPALES (RECAUDACIÓN Y RENTAS)
 
 ### 1.1. Determinación y Liquidación Trazable de Tasas
-- **Padrón Tributario Único:** Consolidación de obligaciones vinculadas al número de DNI/CUIT del contribuyente, partida catastral e inscripción comercial.
+- **Padrón Tributario Único:** Consolidación de obligaciones vinculadas al número de DNI/CUIT de la persona titular de obligaciones, partida catastral e inscripción comercial.
 - **Liquidación Automática:** Aplicación determinista de alícuotas, mínimos y coeficientes establecidos por la Ordenanza General Tributaria vigente, sin intervención discrecional.
 - **Transparencia en Conceptos:** Desglose claro en cada comprobante de tasa (inmobiliaria, comercial, cementerio, patentes, desmalezamiento).
 
@@ -59,7 +61,7 @@ En la administración del patrimonio común, la obra pública (empedrado, asfalt
 - **Conciliación Bancaria Automática:** Verificación diaria entre los ingresos asentados en el sistema y los extractos bancarios de las cuentas oficiales del Municipio.
 
 ### 1.3. Cuenta Corriente y Regularización Tributaria
-- **Estado de Cuenta en Tiempo Real:** Ficha histórica de obligaciones devengadas, canceladas y en mora por contribuyente.
+- **Estado de Cuenta Actualizado y Trazable:** Ficha histórica de obligaciones devengadas, canceladas y en mora por titular de obligaciones, consultable por la persona titular autenticada.
 - **Planes de Moratoria Normados:** Aplicación de esquemas de facilidades de pago (hasta 12 o 24 cuotas) fijados exclusivamente por Ordenanza del Deliberante.
 - **Certificado de Libre Deuda:** Emisión con código de verificación registral (QR/Hash) para trámites de habilitación o venta inmobiliaria.
 
@@ -114,7 +116,7 @@ El patrimonio de la Municipalidad de Jardín América se divide y gestiona en tr
   - *Seguros y Verificación Técnica:* Control de vencimientos de pólizas y VTV.
 
 ### 3.4. Gestión de Depósito Central y Stock de Insumos
-- **Existencias en Tiempo Real:** Control del stock de insumos críticos (combustibles, lubricantes, tosca, asfalto frío, tubos de alcantarillado, repuestos, útiles de oficina, medicamentos).
+- **Control Actualizado de Existencias:** Seguimiento del stock de insumos críticos (combustibles, lubricantes, tosca, asfalto frío, tubos de alcantarillado, repuestos, útiles de oficina, medicamentos), con registros de ingreso y egreso trazables.
 - **Vale de Salida de Materiales:** Ningún material se retira del depósito sin la firma del responsable de la obra o servicio correspondiente.
 
 ---

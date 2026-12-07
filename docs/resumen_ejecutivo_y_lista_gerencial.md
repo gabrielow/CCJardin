@@ -8,6 +8,8 @@
 
 **ControlMuni** es la plataforma institucional integral diseñada para estructurar el ordenamiento administrativo, la fiscalización tributaria, el control del gasto público y la custodia inalterable del patrimonio de la Municipalidad de Jardín América.
 
+> **Estado:** visión y propuesta en desarrollo. No hay roles asignados, canales oficiales relevados, normativa local validada ni capacidad presupuestaria confirmada. Las decisiones de la Parte II son propuestas para análisis, no actos aprobados.
+
 ### Síntesis de los Principios Rectores:
 
 > Los **4 pilares estratégicos** de la gestión (Cuentas claras, Salud, Seguridad y Educación) se desarrollan en [analisis_aplicacion_controlmuni_4_pilares.md](analisis_aplicacion_controlmuni_4_pilares.md).
@@ -20,22 +22,23 @@
    - **Prohibición Absoluta de Promoción Personal:** Se prohíbe incluir nombres propios, rostros, firmas promocionales, logos personales o eslogans partidarios de funcionarios en funciones en cualquier bien, obra, vehículo, documento o canal oficial.
    - **Prohibición Estricta del Uso de Recursos Municipales:** Queda vetada la utilización de fondos, maquinarias, personal, bienes o infraestructura informática para propaganda política.
 
-3. **Transparencia en Obra Pública y Difusión 100% Virtual:**
+3. **Transparencia en Obra Pública y Difusión Predominantemente Virtual:**
    - Publicación analítica del **Costo Real Directo en Materiales y Logística** (maquinaria, combustible diésel y horas hombre) por cada obra ejecutada.
-   - **Cero Cartelería Física ni Impresos Innecesarios:** Difusión y notificaciones 100% mediante el Portal Virtual Institucional neutro y notificaciones electrónicas.
+   - **Reducción de cartelería física e impresos innecesarios:** difusión y notificaciones principalmente virtuales mediante el Portal Virtual Institucional neutro y notificaciones electrónicas, sin eliminar las publicaciones o señalizaciones exigidas por la normativa.
+   - **Nota de accesibilidad y legalidad:** la difusión virtual se complementa con canales accesibles para personas sin conectividad o con dificultades de acceso y con las publicaciones oficiales que exija la normativa aplicable; no se reemplazan las notificaciones legalmente obligatorias.
 
 4. **Modelo de Licitación a Pymes Locales con Empleados Municipales Inspectores:**
    - Licitaciones abiertas con **cláusula de preferencia a empresas radicadas en Jardín América (sin exclusividad absoluta)**, dinamizando la economía privada local.
    - **Jerarquización del Empleado Público:** El personal municipal actúa como **Inspector Técnico, Auditor de Calidad y Fiscalizador**, eliminando riesgos de pasivos laborales.
 
 5. **Planificación Anual y Flexibilidad Reactiva:**
-   - Combinación del **Plan Anual de Obras Públicas (PAOP)** para dar previsibilidad presupuestaria con un **Fondo de Reserva de Contingencia Urbana (5% a 10%)** y protocolo de contratación urgente (< 24hs) para emergencias e imprevistos climáticos.
+   - Combinación del **Plan Anual de Obras Públicas (PAOP)** para dar previsibilidad presupuestaria con un **Fondo de Reserva de Contingencia Urbana (5% a 10%, sujeto a ordenanza y disponibilidad financiera)** y un protocolo de contratación urgente conforme al régimen vigente y a la declaración formal de emergencia.
 
 ### Pilares estratégicos de aplicación
 
 | Pilar | Alcance | Respuesta de ControlMuni |
 | :--- | :--- | :--- |
-| **Cuentas claras** | Reestructuración digital de la gestión. | Trazabilidad de expedientes, gasto, patrimonio y rentas. |
+| **Cuentas claras** | **“Cuentas claras es más que software; es reestructuración del sistema de gestión municipal”**: organigrama, procesos, roles, optimización de recursos y nuevas tecnologías como apoyo. | Trazabilidad de expedientes, gasto, patrimonio y rentas; base para rendición de los demás pilares. |
 | **Salud** | Gestión hospitalaria y adhesión a proyectos provinciales y nacionales. | Programas, adhesiones, rendiciones e indicadores. |
 | **Seguridad** | Adhesión a proyectos provinciales y nacionales. | Iniciativas, hitos, equipamiento e inversión. |
 | **Educación** | Acompañamiento a escuelas y colegios, proyectos y capital humano. | Establecimientos, acompañamiento y formación. |
@@ -46,7 +49,7 @@
 
 ## 📋 PARTE II: LISTA GERENCIAL DE CONTROL Y TOMA DE DECISIONES
 
-Tabla de decisiones estratégicas para el Intendente, Secretarios y del Concejo Deliberante:
+Tabla de decisiones estratégicas propuestas para análisis de las autoridades (Intendente, Secretarías y Concejo Deliberante). **No implican aprobación ni implementación vigente:**
 
 | Eje de Gestión | Decisiones Gerenciales y Puntos de Control | Documento de Referencia |
 | :--- | :--- | :--- |

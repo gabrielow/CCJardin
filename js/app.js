@@ -1,4 +1,4 @@
-// ControlMuni - Sistema de Ordenamiento y Gestión Municipal
+﻿// ControlMuni - Sistema de Ordenamiento y Gestión Municipal
 document.addEventListener('DOMContentLoaded', () => {
   initNavigation();
   initModals();
@@ -15,7 +15,7 @@ const db = {
       icono: "fa-scale-balanced",
       color: "var(--primary)",
       colorBg: "rgba(16, 185, 129, 0.15)",
-      descripcion: "Reestructuración digital de la gestión para que expedientes, gasto, patrimonio y rentas sean trazables y auditables.",
+      descripcion: "Cuentas claras es más que software; es reestructuración del sistema de gestión municipal (organigrama, procesos, roles y recursos), con tecnología como apoyo, para que expedientes, gasto, patrimonio y rentas sean trazables y auditables.",
       cobertura: ["Expedientes", "Control de Gestión", "Tributario", "Finanzas", "Patrimonio", "Padrón"],
       indicador: "Trazabilidad completa de expedientes y gastos"
     },
@@ -75,18 +75,18 @@ const db = {
     { id: "INC-1091", fecha: "2026-07-31", barrio: "Centro", tipo: "Conservación de Vía Pública", detalle: "Reparación de calzada frente al Centro Cultural", estado: "En Curso", urgencia: "Alta" },
     { id: "INC-1090", fecha: "2026-07-30", barrio: "Barrio 130 Viviendas", tipo: "Mantenimiento Espacios Verdes", detalle: "Desmalezamiento y limpieza en plazoleta", estado: "Resuelto", urgencia: "Baja" }
   ],
-  // Padrón Unificado de Vecinos y Establecimientos.
+  // Padrón Unificado de Personas y Establecimientos.
   // Privacidad por diseño: solo códigos seudónimos, zona, categoría y situación.
   // No se almacenan nombres, DNI/CUIT, domicilios exactos, partidas ni montos.
   padron: [
-    { codigo: "VE-0001", tipo: "Vecino", zona: "Centro", categoria: "Persona física", estado: "Al día" },
-    { codigo: "VE-0002", tipo: "Vecino", zona: "Norte", categoria: "Persona física", estado: "Regularización" },
-    { codigo: "VE-0003", tipo: "Vecino", zona: "Sur", categoria: "Persona física", estado: "Al día" },
-    { codigo: "VE-0004", tipo: "Vecino", zona: "Este", categoria: "Persona física", estado: "Vencido" },
-    { codigo: "VE-0005", tipo: "Vecino", zona: "Oeste", categoria: "Persona física", estado: "Al día" },
-    { codigo: "VE-0006", tipo: "Vecino", zona: "Centro", categoria: "Persona física", estado: "Al día" },
-    { codigo: "VE-0007", tipo: "Vecino", zona: "Norte", categoria: "Persona física", estado: "Al día" },
-    { codigo: "VE-0008", tipo: "Vecino", zona: "Sur", categoria: "Persona física", estado: "Regularización" },
+    { codigo: "VE-0001", tipo: "Persona", zona: "Centro", categoria: "Persona física", estado: "Al día" },
+    { codigo: "VE-0002", tipo: "Persona", zona: "Norte", categoria: "Persona física", estado: "Regularización" },
+    { codigo: "VE-0003", tipo: "Persona", zona: "Sur", categoria: "Persona física", estado: "Al día" },
+    { codigo: "VE-0004", tipo: "Persona", zona: "Este", categoria: "Persona física", estado: "Vencido" },
+    { codigo: "VE-0005", tipo: "Persona", zona: "Oeste", categoria: "Persona física", estado: "Al día" },
+    { codigo: "VE-0006", tipo: "Persona", zona: "Centro", categoria: "Persona física", estado: "Al día" },
+    { codigo: "VE-0007", tipo: "Persona", zona: "Norte", categoria: "Persona física", estado: "Al día" },
+    { codigo: "VE-0008", tipo: "Persona", zona: "Sur", categoria: "Persona física", estado: "Regularización" },
     { codigo: "EST-0001", tipo: "Comercio", zona: "Centro", categoria: "Gastronomía", estado: "Al día" },
     { codigo: "EST-0002", tipo: "Comercio", zona: "Sur", categoria: "Retail", estado: "Vencido" },
     { codigo: "EST-0003", tipo: "Comercio", zona: "Norte", categoria: "Servicios", estado: "Al día" },
@@ -118,7 +118,7 @@ const db = {
         mision: "Coordinar la administración general, el registro y la atención ciudadana.",
         decide: "Derivaciones, prioridades administrativas y comunicación institucional.",
         controla: "Trazabilidad de expedientes y cumplimiento de plazos.",
-        herramienta: "Expedientes y Atención al Vecino",
+        herramienta: "Expedientes y Atención a la Ciudadanía",
         indicador: "Expedientes derivados en plazo."
       },
       {
@@ -218,7 +218,7 @@ const db = {
         indicador: "Expedientes con trazabilidad completa."
       },
       {
-        nombre: "Atención al Vecino", ambito: "Ejecutivo", tipo: "Operación", icono: "fa-headset",
+        nombre: "Atención a la Ciudadanía", ambito: "Ejecutivo", tipo: "Operación", icono: "fa-headset",
         mision: "Atender consultas, turnos y reclamos de la ciudadanía.",
         decide: "Respuesta de primer nivel y derivación.",
         controla: "Tiempos de respuesta y satisfacción.",
@@ -243,7 +243,7 @@ const db = {
       },
       {
         nombre: "Concejales", ambito: "Legislativo", tipo: "Representación", icono: "fa-user-pen",
-        mision: "Representar a los vecinos, presentar iniciativas y ejercer el control.",
+        mision: "Representar a la ciudadanía, presentar iniciativas y ejercer el control.",
         decide: "Voto, proyectos y pedidos de informe.",
         controla: "Actos del Ejecutivo y respuesta a pedidos de informe.",
         herramienta: "Proyectos y pedidos de informe",
@@ -353,7 +353,7 @@ const db = {
         verifica: "Presupuesto, ordenanzas, ejecución y pedidos de informe."
       },
       {
-        nombre: "Control ciudadano", icono: "fa-users-viewfinder", ejecuta: "Vecinos, contribuyentes y organizaciones",
+        nombre: "Control social", icono: "fa-users-viewfinder", ejecuta: "Personas y organizaciones con obligaciones municipales y otras organizaciones",
         verifica: "Publicación, acceso a la información y control social."
       }
     ],
@@ -765,14 +765,14 @@ function renderPadron(data = db.padron) {
   const alDia = db.padron.filter(p => p.estado === 'Al día').length;
   const regularizacion = db.padron.filter(p => p.estado === 'Regularización').length;
   const vencidos = db.padron.filter(p => p.estado === 'Vencido').length;
-  const establecimientos = db.padron.filter(p => p.tipo !== 'Vecino').length;
+  const establecimientos = db.padron.filter(p => p.tipo !== 'Persona').length;
   const porcentaje = total ? Math.round((alDia / total) * 100) : 0;
 
   const stats = document.getElementById('padron-stats');
   if (stats) {
     const tarjetas = [
       { titulo: 'Empadronados', valor: total, detalle: 'Registros seudonimizados', icono: 'fa-address-book', color: 'var(--primary)', fondo: 'var(--primary-light)' },
-      { titulo: 'Vecinos', valor: total - establecimientos, detalle: 'Personas físicas', icono: 'fa-user', color: 'var(--secondary)', fondo: 'rgba(14, 165, 233, 0.15)' },
+      { titulo: 'Personas', valor: total - establecimientos, detalle: 'Personas físicas', icono: 'fa-user', color: 'var(--secondary)', fondo: 'rgba(14, 165, 233, 0.15)' },
       { titulo: 'Establecimientos', valor: establecimientos, detalle: 'Comercios, educación, salud y organizaciones', icono: 'fa-store', color: 'var(--accent)', fondo: 'var(--accent-light)' },
       { titulo: 'Al día', valor: `${porcentaje}%`, detalle: `${alDia} de ${total} registros`, icono: 'fa-circle-check', color: '#10b981', fondo: 'rgba(16, 185, 129, 0.15)' },
       { titulo: 'En regularización', valor: regularizacion, detalle: 'Planes vigentes', icono: 'fa-hourglass-half', color: 'var(--accent)', fondo: 'var(--accent-light)' },
@@ -983,7 +983,7 @@ function setupEventListeners() {
       const nuevo = {
         id: `EXP-2026-00${db.tramites.length + 42}`,
         fecha: new Date().toISOString().split('T')[0],
-        titular: document.getElementById('input-ciudadano').value,
+        titular: document.getElementById('input-persona').value,
         dni: 'reservado',
         tipo: document.getElementById('select-tipo-tramite').value,
         pilar: pilar,
@@ -1178,7 +1178,7 @@ window.verFichaPadron = function(codigo) {
     renderPadron();
     alert(`FICHA INTERNA (SIMULACIÓN)\nCódigo: ${p.codigo}\nTipo: ${p.tipo}\nZona: ${p.zona}\nCategoría: ${p.categoria}\nSituación: ${p.estado}\n\nIdentidad: reservada\nDocumento: ••.•••.•••\nDomicilio exacto: reservado (solo zona)\nPartida: reservada\nMonto: reservado\n\nAcceso registrado: ${db.accesoInterno.rol} — ${db.accesoInterno.motivo}`);
   } else {
-    alert(`FICHA PÚBLICA DEL PADRÓN\nCódigo seudónimo: ${p.codigo}\nTipo: ${p.tipo}\nZona: ${p.zona}\nCategoría / Rubro: ${p.categoria}\nSituación: ${p.estado}\n\nIdentidad, documento, domicilio exacto, partida y montos: RESERVADOS.\n\nPara consultar datos individuales se requiere rol habilitado y motivo. Todo acceso se audita.\nLey 25.326 — Protección de Datos Personales.`);
+    alert(`FICHA PÚBLICA DEL PADRÓN\nCódigo seudónimo: ${p.codigo}\nTipo: ${p.tipo}\nZona: ${p.zona}\nCategoría / Rubro: ${p.categoria}\nSituación: ${p.estado}\n\nIdentidad, documento, domicilio exacto, partida y montos: RESERVADOS.\n\nPara consultar datos individuales se requiere rol habilitado y motivo. En producción, todo acceso se registra en una auditoría inmutable. Esta demo no contiene datos personales reales.\nLey 25.326 — Protección de Datos Personales y normativa provincial aplicable.`);
   }
 };
 

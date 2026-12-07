@@ -1,23 +1,27 @@
 # Análisis y Aplicación de ControlMuni a los 4 Pilares de la Gestión Municipal
 **Municipalidad de Jardín América, Provincia de Misiones, Argentina**
 
+> **Estado:** documento de visión y propuesta en desarrollo. No hay personas asignadas a los roles, canales oficiales relevados, normativa local validada ni capacidad presupuestaria confirmada. Las referencias a responsables, plazos y herramientas son propuestas a validar.
+
 ---
 
 ## 1. Propósito y alcance
 
 Este documento analiza el sistema **ControlMuni** en su estado actual y define su aplicación concreta a los **cuatro pilares fundamentales** de la gestión municipal:
 
-1. **Cuentas claras** — reestructuración digital de la gestión.
+1. **Cuentas claras** — **“Cuentas claras es más que software; es reestructuración del sistema de gestión municipal”** (organigrama y roles, procesos y circuitos, optimización de recursos y aprovechamiento de nuevas tecnologías en la administración), con apoyo de herramientas digitales y datos.
 2. **Salud** — gestión hospitalaria y adhesión a proyectos provinciales y nacionales.
 3. **Seguridad** — adhesión a proyectos provinciales y nacionales.
 4. **Educación** — acompañamiento a escuelas y colegios, adhesión a proyectos provinciales y nacionales y fortalecimiento del capital humano.
+
+**Aclaración central (Cuentas claras):** **“Cuentas claras es más que software; es reestructuración del sistema de gestión municipal”**. Es una reforma del funcionamiento institucional: reconstruir la estructura funcional (organigrama y matriz de responsabilidades), rediseñar la gestión y los circuitos (ingresos, gastos, patrimonio, expedientes), optimizar el uso de recursos y personas, e incorporar tecnologías (digitalización, trazabilidad, analítica/IA con gobernanza) como **soporte** de esa reforma, no como sustituto de decisiones ni de normas.
 
 El análisis distingue dos planos:
 
 - **Plano funcional-administrativo:** qué procesos, registros, controles e indicadores requiere cada pilar.
 - **Plano técnico:** qué resuelve hoy ControlMuni, qué debe adaptarse y qué debe incorporarse para sostener esos procesos con trazabilidad, seguridad y perdurabilidad.
 
-**Criterio rector:** los cuatro pilares son el marco principal. ControlMuni es la **base administrativa transversal** que los ordena, registra, controla y hace auditables. La plataforma no reemplaza la política sanitaria, educativa o de seguridad: provee el soporte institucional para ejecutarlas con cuentas claras.
+**Criterio rector:** los cuatro pilares son el marco principal. ControlMuni y otras herramientas digitales son **apoyo transversal** para ordenar, registrar, controlar y hacer auditables los procesos; la reforma de fondo de Cuentas claras incluye también norma, roles, capacitación y gestión del cambio. La plataforma no reemplaza la política sanitaria, educativa o de seguridad: provee soporte institucional para ejecutarlas con cuentas claras.
 
 ---
 
@@ -49,7 +53,7 @@ El resultado esperado es una plataforma única donde **cada peso ejecutado, cada
 
 | Pilar | Alcance principal | Resultado esperado | Indicador clave |
 | :--- | :--- | :--- | :--- |
-| **Cuentas claras** | Reestructuración digital de la gestión administrativa, financiera, tributaria y patrimonial. | Trazabilidad integral del expediente, del gasto y del patrimonio; información verificable para la ciudadanía y los organismos de control. | Porcentaje de expedientes y gastos con trazabilidad digital completa. |
+| **Cuentas claras** | Reestructuración del sistema de gestión municipal (administrativa, financiera, tributaria y patrimonial): organigrama y roles, procesos y circuitos, optimización de recursos y uso de nuevas tecnologías como apoyo. | Trazabilidad integral del expediente, del gasto y del patrimonio; información verificable para la ciudadanía y los organismos de control. | Porcentaje de expedientes y gastos con trazabilidad completa (según madurez del sistema). |
 | **Salud** | Gestión hospitalaria municipal y adhesión a proyectos provinciales y nacionales, incluidos los provisionales. | Convenios y adhesiones ordenadas, con responsables, plazos, rendiciones y resultados verificables. | Porcentaje de adhesiones vigentes con rendición al día. |
 | **Seguridad** | Adhesión a proyectos provinciales y nacionales, equipamiento y articulación territorial. | Iniciativas de seguridad formalizadas, con seguimiento de hitos, inversión y resultados. | Porcentaje de proyectos de seguridad en ejecución con hitos cumplidos. |
 | **Educación** | Acompañamiento a escuelas y colegios, adhesión a proyectos provinciales y nacionales y capital humano. | Acompañamiento documentado, proyectos articulados y acciones de formación con impacto medible. | Porcentaje de establecimientos acompañados y acciones de capital humano ejecutadas. |
@@ -62,7 +66,7 @@ Los cuatro pilares son **categorías de gestión**, no estructuras paralelas. Ca
 - Registro único de proyectos y adhesiones.
 - Circuito único del gasto.
 - Inventario único de patrimonio.
-- Padrón único de vecinos y establecimientos.
+- Padrón único de personas y establecimientos.
 - Registro único de incidencias territoriales.
 - Auditoría y trazabilidad comunes.
 
@@ -194,7 +198,7 @@ La documentación existente es valiosa y consistente en su tono. El estado actua
 | **Proyectos y Adhesiones** | Gestionar el ciclo de vida de programas y convenios. | Todos, con mayor intensidad en Salud, Seguridad y Educación |
 | **Finanzas** | Imputar reservas, compromisos, devengados y órdenes de pago. | Todos |
 | **Patrimonio** | Inventariar bienes, equipamiento y vehículos afectados. | Todos |
-| **Padrón** | Identificar vecinos, inmuebles, comercios y establecimientos. | Todos |
+| **Padrón** | Identificar personas, inmuebles, comercios y establecimientos. | Todos |
 | **Incidencias** | Recibir y resolver demandas territoriales. | Todos |
 | **Documentos** | Adjuntar, versionar y validar instrumentos legales. | Todos |
 | **Auditoría** | Registrar accesos y cambios de forma inmutable. | Todos |
@@ -559,7 +563,7 @@ Este módulo es la pieza que permite aplicar ControlMuni a los cuatro pilares, e
 | **Pilar** | Eje estratégico de gestión. | 1:N Proyecto, Expediente, Indicador |
 | **Proyecto/Adhesión** | Programa, convenio o iniciativa. | N:1 Pilar; 1:N Expediente, Gasto, Hito, Documento |
 | **Expediente** | Actuación administrativa. | N:1 Pilar, Proyecto; 1:N Documento, Pase |
-| **Contribuyente** | Persona física o jurídica. | 1:N Obligación, Inmueble, Establecimiento |
+| **Persona titular de obligaciones** | Persona física o jurídica con obligaciones tributarias municipales. | 1:N Obligación, Inmueble, Establecimiento |
 | **Establecimiento** | Escuela, centro de salud, comercio u organismo. | N:1 Padrón; 1:N Acompañamiento, Incidencia |
 | **Gasto** | Imputación presupuestaria. | N:1 Proyecto, Partida; 1:N Documento |
 | **Bien** | Bien mueble o inmueble. | N:1 Dependencia; N:1 Proyecto |
@@ -600,7 +604,7 @@ Este módulo es la pieza que permite aplicar ControlMuni a los cuatro pilares, e
 - **Responsable de área:** ejecución de expedientes y tareas.
 - **Administrador de datos:** padrón, usuarios y configuraciones.
 - **Auditor:** lectura de registros y auditoría.
-- **Ciudadano:** consulta pública y trámites habilitados.
+- **Ciudadanía:** consulta pública y trámites habilitados.
 
 ### 9.3. Seguridad y datos
 

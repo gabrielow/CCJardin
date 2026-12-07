@@ -9,7 +9,7 @@
 
 | Pilar | Enunciado | Resultado esperado |
 | :--- | :--- | :--- |
-| **Cuentas claras** | Reestructuración digital de la gestión. | Trazabilidad de expedientes, gasto y patrimonio. |
+| **Cuentas claras** | **“Cuentas claras es más que software; es reestructuración del sistema de gestión municipal”**: organigrama, procesos, roles, optimización de recursos y nuevas tecnologías como apoyo. | Trazabilidad de expedientes, gasto y patrimonio, con gestión ordenada y rendición. |
 | **Salud** | Gestión hospitalaria y adhesión a proyectos provinciales y nacionales. | Adhesiones, rendiciones y resultados verificables. |
 | **Seguridad** | Adhesión a proyectos provinciales y nacionales. | Iniciativas con hitos, inversión y control. |
 | **Educación** | Acompañamiento a escuelas y colegios, adhesión a proyectos y capital humano. | Establecimientos acompañados y formación con impacto medible. |
@@ -35,7 +35,7 @@ Todos los pilares utilizan la misma base:
 2. **Proyectos y Adhesiones:** ciclo de vida de programas y convenios.
 3. **Finanzas:** Reserva → Compromiso → Devengado → Orden de Pago.
 4. **Patrimonio:** bienes, equipamiento y vehículos con custodio.
-5. **Padrón:** vecinos, inmuebles, comercios y establecimientos.
+5. **Padrón:** personas, inmuebles, comercios y establecimientos.
 6. **Incidencias:** demandas territoriales por barrio y categoría.
 7. **Documentos:** convenios, actas, rendiciones y respaldos.
 8. **Auditoría:** registro inmutable de accesos y cambios.
@@ -67,9 +67,11 @@ Todo registro relevante debe indicar:
 
 ### 5.1. Detalle del pilar Cuentas claras
 
-El pilar se organiza en **tres cadenas** (ingresos, gastos y patrimonio), **cuatro controles** (interno, externo, político y ciudadano) y una **matriz de roles** que separa autorización, registro, pago y control.
+El pilar se organiza en **tres cadenas** (ingresos, gastos y patrimonio), **cuatro controles** (interno, externo, político y social) y una **matriz de roles propuesta** que separa autorización, registro, pago y control.
 
-- **Ejecutivo:** Intendente, Hacienda, Contaduría, Tesorería, Compras, Rentas, Obras, Patrimonio, RRHH, Sistemas, Auditoría Interna, Mesa de Entradas y Atención al Vecino.
+> **Estado:** los roles y áreas que siguen son un **modelo de diseño**, no designaciones vigentes. El proyecto está en desarrollo y no tiene personas asignadas a estos roles.
+
+- **Ejecutivo:** Intendente, Hacienda, Contaduría, Tesorería, Compras, Rentas, Obras, Patrimonio, RRHH, Sistemas, Auditoría Interna, Mesa de Entradas y Atención a la Ciudadanía.
 - **Legislativo:** Concejo Deliberante, Presidencia, Concejales, comisiones de Hacienda, Legislación, Obras y Control, Secretaría del Concejo y comisión auditora externa.
 - **Regla de oro:** quien autoriza no paga, quien paga no registra, quien registra no controla.
 

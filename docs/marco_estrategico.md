@@ -2,6 +2,8 @@
 **Municipalidad de Jardín América, Provincia de Misiones, Argentina**
 **Sistema de Ordenamiento y Gestión Municipal (ControlMuni)**
 
+> **Estado:** documento de principios y visión institucional. No constituye normativa vigente ni implica roles asignados, plazos aprobados o capacidad operativa confirmada.
+
 ---
 
 ## 1. Declaración de Principios de Vida Infinita
@@ -37,20 +39,20 @@ Administrar equitativamente los recursos públicos, ordenar el desarrollo territ
 - Eliminación de la discrecionalidad administrativa mediante requisitos explícitos y secuencia obligatoria de pasos.
 
 ### 4.3. Eficiencia Sólida y Solución de Problemas Reales
-- Enfoque pragmático orientado a resolver problemas concretos de los vecinos (servicios urbanos, estado de cuentas, seguridad territorial, infraestructura).
+- Enfoque pragmático orientado a resolver problemas concretos de la comunidad (servicios urbanos, estado de cuentas, seguridad territorial, infraestructura).
 - Medición objetiva de los tiempos de resolución y calidad de atención.
 
 ### 4.4. Autonomía y Soberanía sobre los Datos
 - Utilización de formatos estandarizados y abiertos para que la memoria institucional pertenezca al pueblo de Jardín América y no a proveedores externos o plataformas cerradas.
 
 ### 4.5. Gobernanza de Datos Públicos y Privados
-- Clasificación rigurosa entre **Datos Públicos** (transparencia activa, costo real de obras, normativas) y **Datos Privados/Sensibles** (protección estricta de datos personales de contribuyentes).
+- Clasificación rigurosa entre **Datos Públicos** (transparencia activa, costo real de obras, normativas) y **Datos Privados/Sensibles** (protección estricta de datos personales de personas con obligaciones tributarias municipales).
 - Protocolo de seguridad RBAC, anonimización en estadísticas públicas e inmutabilidad de los registros de auditoría.
 - **Documentación Maestra Específica:** Ver [docs/protocolo_datos_publicos_y_privados.md](protocolo_datos_publicos_y_privados.md)
 
 ### 4.6. Neutralidad e Integridad de Recursos Públicos (Prohibición de Promoción)
 - Queda **estrictamente prohibida la utilización de recursos municipales** (financieros, bienes muebles/inmuebles, parque automotor, insumos, personal o canales institucionales) para la promoción o propaganda personal, política o partidaria de cualquier funcionario o tercero.
-- Los actos de gobierno, infraestructura y servicios pertenecen a la Municipalidad de Jardín América y a sus vecinos, manteniendo siempre una identidad neutra e institucional.
+- Los actos de gobierno, infraestructura y servicios pertenecen a la Municipalidad de Jardín América y a su comunidad, manteniendo siempre una identidad neutra e institucional.
 
 ---
 
@@ -58,8 +60,9 @@ Administrar equitativamente los recursos públicos, ordenar el desarrollo territ
 
 1. **Hito 1: Estandarización Normativa y Registro Base de Actuaciones.**
 2. **Hito 2: Consolidación Tributaria, Catastral y Padrón Unificado.**
-3. **Hito 3: Despacho Territorial e Incidencias en Servicios Públicos.**
-4. **Hito 4: Custodia del Legado, Auditoría Inmutable y Soberanía Tecnológica.**
+3. **Hito 3: Control Patrimonial, Parque Automotor y Depósito.**
+4. **Hito 4: Despacho Territorial e Incidencias en Servicios Públicos.**
+5. **Hito 5: Custodia del Legado, Rendición al Tribunal de Cuentas y Soberanía Tecnológica.**
 
 ---
 
@@ -67,4 +70,4 @@ Administrar equitativamente los recursos públicos, ordenar el desarrollo territ
 
 - **Autoridad Directiva (Intendente / Secretarios):** Planificación, toma de decisiones estratégicas e inspección global del desempeño.
 - **Responsables de Área (Oficiales Administrativos):** Ejecución rigurosa de los procedimientos normados en sus respectivas dependencias.
-- **Ciudadanos / Contribuyentes:** Ejercicio de derechos, cumplimiento de deberes tributarios y solicitud de servicios mediante canales institucionales claros.
+- **Ciudadanía y personas con obligaciones tributarias:** Ejercicio de derechos, cumplimiento de deberes tributarios y solicitud de servicios mediante canales institucionales claros.

@@ -3,9 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prototipo institucional de ControlMuni para la Municipalidad de Jardín América: trazabilidad de expedientes, gasto, patrimonio y padrón con privacidad por diseño.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>ControlMuni - Sistema de Ordenamiento y Gestión Municipal | Jardín América, Misiones</title>
   <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/fontawesome/css/all.min.css">
 </head>
 <body>
 
@@ -80,7 +82,7 @@
           </a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" data-target="sec-contribuyentes">
+          <a class="nav-link" data-target="sec-padron">
             <span class="nav-icon"><i class="fa-solid fa-address-book"></i></span>
             <span>Padrón Unificado</span>
           </a>
@@ -105,7 +107,7 @@
     <header class="topbar">
       <h1 class="page-header-title" id="current-page-title">Pilares Estratégicos</h1>
       <div class="header-actions">
-        <span class="badge badge-success"><i class="fa-solid fa-shield-halved"></i> Sistema Operativo Continuo</span>
+        <span class="badge badge-warning"><i class="fa-solid fa-code-branch"></i> Prototipo en desarrollo</span>
         <button class="btn btn-outline" onclick="openModal('modal-tramite')">
           <i class="fa-solid fa-folder-plus"></i> Caratular Expediente
         </button>
@@ -127,7 +129,7 @@
           <span class="hero-tag"><i class="fa-solid fa-tree"></i> Jardín América • Gestión Municipal</span>
           <h2 class="hero-title">Los 4 Pilares de la Gestión</h2>
           <p class="hero-text">
-            Cuentas claras, Salud, Seguridad y Educación. ControlMuni es la base administrativa transversal que ordena, registra y hace auditables los proyectos, expedientes, recursos e indicadores de cada pilar.
+            Cuentas claras, Salud, Seguridad y Educación. ControlMuni es la base administrativa transversal que ordena, registra y hace auditables los proyectos, expedientes, recursos e indicadores de cada pilar. <strong>Prototipo de visión: no representa una implementación vigente ni roles asignados.</strong>
           </p>
         </div>
 
@@ -252,7 +254,7 @@
                 </div>
                 <div class="org-unit">
                   <strong>Secretaría General</strong>
-                  Mesa de Entradas · Atención al Vecino · Comunicación
+                  Mesa de Entradas · Atención a la Ciudadanía · Comunicación
                 </div>
                 <div class="org-unit">
                   <strong>Secretaría de Gobierno</strong>
@@ -794,11 +796,11 @@
       </section>
 
 
-      <!-- SECTION 6: PADRÓN UNIFICADO DE VECINOS Y ESTABLECIMIENTOS -->
-      <section id="sec-contribuyentes" class="page-section">
+      <!-- SECTION 6: PADRÓN UNIFICADO -->
+      <section id="sec-padron" class="page-section">
         <div class="card">
           <div class="card-header">
-            <h3 class="card-title"><i class="fa-solid fa-address-book"></i> Padrón Unificado de Vecinos y Establecimientos</h3>
+            <h3 class="card-title"><i class="fa-solid fa-address-book"></i> Padrón Unificado</h3>
             <span class="badge badge-success"><i class="fa-solid fa-lock"></i> Privacidad por diseño</span>
           </div>
 
@@ -830,7 +832,7 @@
             <input type="text" id="search-padron" class="form-input search-box" placeholder="Buscar por código, zona, tipo o rubro...">
             <select id="filter-tipo-padron" class="form-select" style="max-width:220px;">
               <option value="">Todos los tipos</option>
-              <option value="Vecino">Vecinos</option>
+              <option value="Persona">Personas</option>
               <option value="Comercio">Comercios</option>
               <option value="Educación">Educación</option>
               <option value="Salud">Salud</option>
@@ -904,7 +906,7 @@
       </div>
       <div class="form-group">
         <label class="form-label">Titular / Solicitante</label>
-        <input type="text" id="input-ciudadano" class="form-input" required placeholder="Identidad reservada o dependencia (ej.: Secretaría de Salud)">
+        <input type="text" id="input-persona" class="form-input" required placeholder="Identidad reservada o dependencia (ej.: Secretaría de Salud)">
       </div>
       <div class="form-group">
         <label class="form-label">Pilar Estratégico</label>
