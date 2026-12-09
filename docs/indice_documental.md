@@ -13,6 +13,7 @@ Clasificación del material del proyecto por tipo y estado, conforme a las [regl
 | [guia_de_redaccion_del_proyecto.md](guia_de_redaccion_del_proyecto.md) | Regla interna | Borrador | Criterios editoriales y matriz de corrección estilística. |
 | [plantilla_documento.md](plantilla_documento.md) | Herramienta | Borrador | Encabezado y estructura mínima de un documento nuevo. |
 | [plan_de_trabajo_90_dias.md](plan_de_trabajo_90_dias.md) | Plan | Borrador | Tareas hasta la elección de marzo de 2027. |
+| [paleta_visual.md](paleta_visual.md) | Herramienta | Borrador | Paleta inspirada en Misiones, con reglas de uso y contraste. Vista previa: [paleta_visual.html](paleta_visual.html). |
 
 ## 2. Propuesta y marco institucional
 

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paleta visual · Cuentas claras</title>
+<style>
+  :root {
+    --verde-900: #0F3D2C;
+    --verde-700: #14603F;
+    --verde-600: #1A7350;
+    --verde-100: #E4EFE8;
+    --tierra-700: #8C3120;
+    --tierra-600: #A03A26;
+    --tierra-100: #F6E7E2;
+    --violeta-700: #574787;
+    --violeta-600: #6B57A5;
+    --violeta-100: #ECE8F6;
+    --papel: #FBF8F3;
+    --arena: #F6F1E7;
+    --linea: #D9D1C3;
+    --gris: #5B665E;
+    --tinta: #20261F;
+    --blanco: #FFFFFF;
+    --exito: #14603F;
+    --exito-fondo: #E4EFE8;
+    --advertencia: #8A5A12;
+    --advertencia-fondo: #FBF0D9;
+    --riesgo: #8C3120;
+    --riesgo-fondo: #F6E7E2;
+    --info: #574787;
+    --info-fondo: #ECE8F6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    background: var(--papel);
+    color: var(--tinta);
+    line-height: 1.5;
+  }
+  header {
+    background: var(--verde-900);
+    color: var(--blanco);
+    padding: 36px 28px;
+  }
+  header h1 { margin: 0 0 6px; font-size: 1.7rem; font-weight: 600; }
+  header p { margin: 0; color: #CFE3D8; font-size: 0.95rem; }
+  main { max-width: 1100px; margin: 0 auto; padding: 28px; }
+  section { margin-bottom: 36px; }
+  h2 {
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gris);
+    border-bottom: 1px solid var(--linea);
+    padding-bottom: 8px;
+    margin: 0 0 16px;
+  }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
+  .swatch {
+    background: var(--blanco);
+    border: 1px solid var(--linea);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .chip { height: 72px; }
+  .meta { padding: 10px 12px; }
+  .meta strong { display: block; font-size: 0.9rem; }
+  .meta code { font-size: 0.8rem; color: var(--gris); }
+  .meta span { display: block; font-size: 0.78rem; color: var(--gris); margin-top: 4px; }
+  .proportion { display: flex; height: 36px; border-radius: 6px; overflow: hidden; border: 1px solid var(--linea); }
+  .proportion div { display: flex; align-items: center; justify-content: center; font-size: 0.72rem; color: var(--blanco); }
+  .p-neutral { width: 60%; background: var(--arena); color: var(--tinta) !important; }
+  .p-green { width: 25%; background: var(--verde-700); }
+  .p-violet { width: 10%; background: var(--violeta-600); }
+  .p-earth { width: 5%; background: var(--tierra-600); }
+  .legend { display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.8rem; color: var(--gris); margin-top: 8px; }
+  .example { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 16px; }
+  @media (max-width: 720px) { .example { grid-template-columns: 1fr; } }
+  .card { background: var(--blanco); border: 1px solid var(--linea); border-radius: 8px; padding: 18px; }
+  .card h3 { margin: 0 0 4px; color: var(--verde-900); font-size: 1.05rem; }
+  .card .sub { color: var(--gris); font-size: 0.82rem; margin-bottom: 14px; }
+  .btn {
+    display: inline-block; border: 0; border-radius: 6px; padding: 9px 16px;
+    font-size: 0.85rem; font-weight: 600; cursor: pointer;
+  }
+  .btn-primary { background: var(--verde-700); color: var(--blanco); }
+  .btn-secondary { background: transparent; color: var(--verde-700); border: 1px solid var(--verde-700); }
+  .alert { border-radius: 6px; padding: 10px 12px; font-size: 0.82rem; margin-top: 10px; border-left: 4px solid; }
+  .alert-ok { background: var(--exito-fondo); color: var(--exito); border-color: var(--exito); }
+  .alert-warn { background: var(--advertencia-fondo); color: var(--advertencia); border-color: var(--advertencia); }
+  .alert-risk { background: var(--riesgo-fondo); color: var(--riesgo); border-color: var(--riesgo); }
+  .alert-info { background: var(--info-fondo); color: var(--info); border-color: var(--info); }
+  table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+  th { text-align: left; color: var(--gris); font-weight: 600; border-bottom: 1px solid var(--linea); padding: 6px 4px; }
+  td { padding: 6px 4px; border-bottom: 1px solid var(--arena); }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+  .link { color: var(--violeta-700); text-decoration: underline; }
+  footer { padding: 20px 28px 40px; color: var(--gris); font-size: 0.75rem; text-align: center; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Paleta visual · Cuentas claras</h1>
+  <p>La Libertad Avanza Misiones – Jardín América · Propuesta para Jardín América</p>
+</header>
+
+<main>
+
+  <section>
+    <h2>Verde Misiones · identidad</h2>
+    <div class="grid">
+      <div class="swatch"><div class="chip" style="background:var(--verde-900)"></div><div class="meta"><strong>Verde 900</strong><code>#0F3D2C</code><span>Títulos y texto de marca</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--verde-700)"></div><div class="meta"><strong>Verde 700</strong><code>#14603F</code><span>Primario: botones y cabeceras</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--verde-600)"></div><div class="meta"><strong>Verde 600</strong><code>#1A7350</code><span>Hover y series de datos</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--verde-100)"></div><div class="meta"><strong>Verde 100</strong><code>#E4EFE8</code><span>Fondos suaves</span></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tierra colorada · arraigo y alerta</h2>
+    <div class="grid">
+      <div class="swatch"><div class="chip" style="background:var(--tierra-700)"></div><div class="meta"><strong>Tierra 700</strong><code>#8C3120</code><span>Riesgo crítico</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--tierra-600)"></div><div class="meta"><strong>Tierra 600</strong><code>#A03A26</code><span>Acento territorial</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--tierra-100)"></div><div class="meta"><strong>Tierra 100</strong><code>#F6E7E2</code><span>Fondo de observaciones</span></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Jacarandá · datos y transparencia</h2>
+    <div class="grid">
+      <div class="swatch"><div class="chip" style="background:var(--violeta-700)"></div><div class="meta"><strong>Violeta 700</strong><code>#574787</code><span>Texto de control</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--violeta-600)"></div><div class="meta"><strong>Violeta 600</strong><code>#6B57A5</code><span>Enlaces y datos abiertos</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--violeta-100)"></div><div class="meta"><strong>Violeta 100</strong><code>#ECE8F6</code><span>Fondo de tableros</span></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Neutros · estructura</h2>
+    <div class="grid">
+      <div class="swatch"><div class="chip" style="background:var(--papel);border-bottom:1px solid var(--linea)"></div><div class="meta"><strong>Papel</strong><code>#FBF8F3</code><span>Fondo principal</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--arena)"></div><div class="meta"><strong>Arena</strong><code>#F6F1E7</code><span>Fondo alterno</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--linea)"></div><div class="meta"><strong>Línea</strong><code>#D9D1C3</code><span>Bordes</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--gris)"></div><div class="meta"><strong>Gris</strong><code>#5B665E</code><span>Texto secundario</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--tinta)"></div><div class="meta"><strong>Tinta</strong><code>#20261F</code><span>Texto principal</span></div></div>
+      <div class="swatch"><div class="chip" style="background:var(--blanco);border-bottom:1px solid var(--linea)"></div><div class="meta"><strong>Blanco</strong><code>#FFFFFF</code><span>Superficies</span></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Proporción de uso · 60 / 25 / 10 / 5</h2>
+    <div class="proportion">
+      <div class="p-neutral">60 % neutros</div>
+      <div class="p-green">25 % verde</div>
+      <div class="p-violet">10 %</div>
+      <div class="p-earth">5 %</div>
+    </div>
+    <div class="legend"><span>Neutros: base</span><span>Verde: identidad</span><span>Violeta: información</span><span>Tierra: acento</span></div>
+  </section>
+
+  <section>
+    <h2>Estados</h2>
+    <div class="grid">
+      <div class="alert alert-ok">✓ Conforme · documentación completa</div>
+      <div class="alert alert-warn">! Advertencia · dato a verificar</div>
+      <div class="alert alert-risk">✕ Riesgo · observación pendiente</div>
+      <div class="alert alert-info">i Información · en revisión</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Ejemplo de aplicación</h2>
+    <div class="example">
+      <div class="card">
+        <h3>Circuito del gasto</h3>
+        <div class="sub">Reserva → Compromiso → Devengado → Orden de Pago</div>
+        <table>
+          <thead><tr><th>Etapa</th><th>Estado</th><th>Responsable</th></tr></thead>
+          <tbody>
+            <tr><td><span class="dot" style="background:var(--verde-700)"></span>Reserva</td><td>Conforme</td><td>Hacienda</td></tr>
+            <tr><td><span class="dot" style="background:var(--verde-600)"></span>Compromiso</td><td>Conforme</td><td>Compras</td></tr>
+            <tr><td><span class="dot" style="background:var(--violeta-600)"></span>Devengado</td><td>En revisión</td><td>Contaduría</td></tr>
+            <tr><td><span class="dot" style="background:var(--tierra-600)"></span>Orden de Pago</td><td>Observado</td><td>Tesorería</td></tr>
+          </tbody>
+        </table>
+        <p style="margin:14px 0 0;"><button class="btn btn-primary">Ver expediente</button> <button class="btn btn-secondary">Descargar</button></p>
+      </div>
+      <div class="card">
+        <h3>Transparencia</h3>
+        <div class="sub">Datos públicos agregados</div>
+        <div class="alert alert-info">Los datos personales se protegen. Se publica información institucional y agregada.</div>
+        <p style="font-size:0.82rem;margin:12px 0 0;">Consulta en el <span class="link">portal de datos abiertos</span>.</p>
+        <div class="alert alert-risk">Riesgo de reidentificación: no publicar.</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Vista previa de diseño · v0.1 · 2026-12-09 · La Libertad Avanza Misiones – Jardín América.<br>
+  Documento de propuesta política; no es un documento oficial de la Municipalidad de Jardín América.
+</footer>
+
+</body>
+</html>

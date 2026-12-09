@@ -14,7 +14,7 @@ const db = {
       nombre: "Cuentas claras",
       icono: "fa-scale-balanced",
       color: "var(--primary)",
-      colorBg: "rgba(16, 185, 129, 0.15)",
+      colorBg: "rgba(95, 196, 147, 0.15)",
       descripcion: "Cuentas claras es más que software; es reestructuración del sistema de gestión municipal (organigrama, procesos, roles y recursos), con tecnología como apoyo, para que expedientes, gasto, patrimonio y rentas sean trazables y auditables.",
       cobertura: ["Expedientes", "Control de Gestión", "Tributario", "Finanzas", "Patrimonio", "Padrón"],
       indicador: "Trazabilidad completa de expedientes y gastos"
@@ -24,7 +24,7 @@ const db = {
       nombre: "Salud",
       icono: "fa-heart-pulse",
       color: "var(--danger)",
-      colorBg: "rgba(239, 68, 68, 0.15)",
+      colorBg: "rgba(224, 122, 99, 0.15)",
       descripcion: "Gestión hospitalaria y adhesión a proyectos provinciales y nacionales, con rendiciones y resultados verificables.",
       cobertura: ["Expedientes", "Proyectos", "Finanzas", "Padrón", "Incidencias"],
       indicador: "Adhesiones vigentes con rendición al día"
@@ -34,7 +34,7 @@ const db = {
       nombre: "Seguridad",
       icono: "fa-shield-halved",
       color: "var(--secondary)",
-      colorBg: "rgba(14, 165, 233, 0.15)",
+      colorBg: "rgba(180, 155, 232, 0.15)",
       descripcion: "Adhesión a proyectos provinciales y nacionales, con seguimiento de hitos, equipamiento e inversión.",
       cobertura: ["Expedientes", "Proyectos", "Finanzas", "Patrimonio", "Incidencias"],
       indicador: "Hitos cumplidos e inversión ejecutada"
@@ -44,7 +44,7 @@ const db = {
       nombre: "Educación",
       icono: "fa-graduation-cap",
       color: "var(--accent)",
-      colorBg: "rgba(245, 158, 11, 0.15)",
+      colorBg: "rgba(217, 139, 114, 0.15)",
       descripcion: "Acompañamiento a escuelas y colegios, adhesión a proyectos y fortalecimiento del capital humano.",
       cobertura: ["Expedientes", "Proyectos", "Padrón", "Incidencias", "Finanzas"],
       indicador: "Establecimientos acompañados y acciones ejecutadas"
@@ -772,11 +772,11 @@ function renderPadron(data = db.padron) {
   if (stats) {
     const tarjetas = [
       { titulo: 'Empadronados', valor: total, detalle: 'Registros seudonimizados', icono: 'fa-address-book', color: 'var(--primary)', fondo: 'var(--primary-light)' },
-      { titulo: 'Personas', valor: total - establecimientos, detalle: 'Personas físicas', icono: 'fa-user', color: 'var(--secondary)', fondo: 'rgba(14, 165, 233, 0.15)' },
+      { titulo: 'Personas', valor: total - establecimientos, detalle: 'Personas físicas', icono: 'fa-user', color: 'var(--secondary)', fondo: 'rgba(180, 155, 232, 0.15)' },
       { titulo: 'Establecimientos', valor: establecimientos, detalle: 'Comercios, educación, salud y organizaciones', icono: 'fa-store', color: 'var(--accent)', fondo: 'var(--accent-light)' },
-      { titulo: 'Al día', valor: `${porcentaje}%`, detalle: `${alDia} de ${total} registros`, icono: 'fa-circle-check', color: '#10b981', fondo: 'rgba(16, 185, 129, 0.15)' },
+      { titulo: 'Al día', valor: `${porcentaje}%`, detalle: `${alDia} de ${total} registros`, icono: 'fa-circle-check', color: '#5FC493', fondo: 'rgba(95, 196, 147, 0.15)' },
       { titulo: 'En regularización', valor: regularizacion, detalle: 'Planes vigentes', icono: 'fa-hourglass-half', color: 'var(--accent)', fondo: 'var(--accent-light)' },
-      { titulo: 'Vencidos', valor: vencidos, detalle: 'Sin plan activo', icono: 'fa-triangle-exclamation', color: 'var(--danger)', fondo: 'rgba(239, 68, 68, 0.15)' }
+      { titulo: 'Vencidos', valor: vencidos, detalle: 'Sin plan activo', icono: 'fa-triangle-exclamation', color: 'var(--danger)', fondo: 'rgba(224, 122, 99, 0.15)' }
     ];
     stats.innerHTML = tarjetas.map(t => `
       <article class="padron-stat">

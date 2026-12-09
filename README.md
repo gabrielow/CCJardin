@@ -85,6 +85,7 @@ Resumen de las reglas que más importan:
 - [Análisis y aplicación a los 4 pilares](docs/analisis_aplicacion_controlmuni_4_pilares.md)
 - [Protocolo de datos públicos y privados](docs/protocolo_datos_publicos_y_privados.md)
 - [Guía de diagnóstico municipal](docs/guia_diagnostico_municipal.md)
+- [Paleta visual](docs/paleta_visual.md) · [vista previa](docs/paleta_visual.html)
 - [Guía de redacción y criterios editoriales](docs/guia_de_redaccion_del_proyecto.md)
 
 ## Demo
