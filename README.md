@@ -1,106 +1,110 @@
-# ControlMuni - Sistema de Ordenamiento y Gestión Municipal
-### Municipalidad de Jardín América, Provincia de Misiones, Argentina
+# Cuentas claras
+## Propuesta de Gobierno para Jardín América
 
-**ControlMuni** es la plataforma institucional diseñada para estructurar el ordenamiento administrativo, la trazabilidad tributaria y la preservación del legado público de la Municipalidad de Jardín América.
+**La Libertad Avanza Misiones – Jardín América**  
+*Ámbito de aplicación: Municipalidad de Jardín América, Provincia de Misiones, Argentina.*
 
-**Demo publicada:** [https://gabrielow.github.io/CCJardin/](https://gabrielow.github.io/CCJardin/)
+**Candidato a intendente:** Gabriel Benítez · **Candidato a concejal:** Gabriel Wolhein
 
-> Prototipo funcional estático: muestra el modelo de gestión y la vista **Gobierno y Roles**. No aplica permisos reales, RBAC ni auditoría inmutable.
->
-> **Privacidad:** la demo no contiene datos personales reales. El **Padrón Unificado** se muestra con códigos seudónimos y datos agregados; nunca publica nombres, DNI/CUIT, domicilios, partidas ni deudas individuales. Ver [protocolo de datos públicos y privados](docs/protocolo_datos_publicos_y_privados.md).
->
-> **Estado del proyecto:** visión y propuesta en desarrollo. **No hay personas asignadas a los roles, canales oficiales relevados, normativa local validada ni capacidad operativa confirmada.** Las referencias a responsables, plazos y herramientas son propuestas a validar; no constituyen un plan aprobado ni un anuncio de implementación.
+> **Esto no es un documento oficial de la Municipalidad.** Es una propuesta política en desarrollo. No usa escudo, sello ni la voz institucional del municipio.
 
 ---
 
-## 🎯 Los 4 Pilares de la Gestión
+## Qué es este proyecto
 
-El sistema se aplica a los cuatro pilares fundamentales definidos para la gestión municipal:
+**“Cuentas claras es más que software; es reestructuración del sistema de gestión municipal.”**
 
-| Pilar | Alcance | Respuesta de ControlMuni |
-| :--- | :--- | :--- |
-| **1. Cuentas claras** | **“Cuentas claras es más que software; es reestructuración del sistema de gestión municipal”**: organigrama, procesos, roles, optimización de recursos y nuevas tecnologías como apoyo. | Trazabilidad de expedientes, gasto, patrimonio y rentas; base para rendición de los demás pilares. |
-| **2. Salud** | Gestión hospitalaria y adhesión a proyectos provinciales y nacionales. | Registro de programas, adhesiones, rendiciones e indicadores. |
-| **3. Seguridad** | Adhesión a proyectos provinciales y nacionales. | Registro de iniciativas, hitos, equipamiento e inversión. |
-| **4. Educación** | Acompañamiento a escuelas y colegios, adhesión a proyectos y capital humano. | Registro de establecimientos, acompañamiento y formación. |
+El propósito es **organizar el cambio de gestión municipal** para que cada decisión, cada peso y cada bien tengan responsable, registro y control. Las herramientas digitales son el medio; el fin es que la gestión pueda **controlarse mediante la información**.
 
-* **Análisis y aplicación a los 4 pilares:** Ver [docs/analisis_aplicacion_controlmuni_4_pilares.md](docs/analisis_aplicacion_controlmuni_4_pilares.md)
-* **Matriz ejecutiva de aplicación:** Ver [docs/coalicion_pilares_jardin_america.md](docs/coalicion_pilares_jardin_america.md)
-* **Cuentas claras — modernización y roles:** Ver [docs/cuentas_claras_modernizacion_y_roles.md](docs/cuentas_claras_modernizacion_y_roles.md)
+Esto implica cuatro frentes:
 
-### Regla de aplicación
+1. **Organigrama y roles:** quién decide, quién registra, quién paga y quién controla, sin concentración de funciones.
+2. **Procesos y circuitos:** ingresos, gastos, patrimonio y expedientes con reglas claras y trazables.
+3. **Optimización de recursos:** menos reprocesos, compras ordenadas, custodias formales y prioridades explícitas.
+4. **Tecnología como apoyo:** información en fuente única, accesos nominales y tableros de control, sin confundir la herramienta con la reforma.
 
-Los cuatro pilares son el marco principal. ControlMuni provee los **servicios transversales** que los ordenan y hacen auditables: expedientes, proyectos y adhesiones, finanzas, patrimonio, padrón, incidencias, documentos, auditoría e indicadores.
+El resultado buscado: **cada expediente, gasto y bien puede responder cuatro preguntas**: ¿a qué pilar pertenece?, ¿qué proyecto lo origina?, ¿quién es responsable?, ¿dónde está el respaldo?
 
-**“Cuentas claras es más que software; es reestructuración del sistema de gestión municipal”:** abarca organigrama, procesos, roles, optimización de recursos y nuevas tecnologías como apoyo. La herramienta digital acompaña esa reforma; no la sustituye.
+## Quiénes somos
 
-Todo registro relevante se imputa a un **pilar**, a un **proyecto o adhesión** cuando corresponda, a una **dependencia responsable** y a un **estado** dentro de un flujo definido.
+Somos un equipo de trabajo de **La Libertad Avanza Misiones – Jardín América**, en articulación con la conducción provincial del partido. La lista está prácticamente confirmada y compite en un contexto donde hoy no hay concejales de nuestro espacio en ejercicio en el municipio.
+
+No gobernamos el municipio. Este repositorio es nuestra **propuesta**, no un plan oficial aprobado.
+
+## Estado actual
+
+| Factor | Situación |
+|---|---|
+| Etapa | Campaña y diseño de propuesta. |
+| Elecciones | Probablemente marzo de 2027 (fecha a confirmar por la justicia electoral). |
+| Presupuesto | Ninguno; esfuerzo individual y voluntario. |
+| Equipo | Dirección de Gabriel Wolhein, dos apoyos fijos y voluntarios. |
+| Acceso al gobierno municipal | Sin contacto directo. |
+| Sistema municipal actual | Desconocido; se presume antiguo, cerrado y con documentación física. |
+| Demo | Prototipo estático de demostración, sin operación real. |
+
+## Los 4 pilares
+
+| Pilar | Enfoque |
+|---|---|
+| **Cuentas claras (base transversal)** | Reestructuración del sistema de gestión municipal: organigrama, procesos, roles, recursos y tecnología como apoyo. |
+| **Salud** | Gestión hospitalaria y adhesión a programas provinciales y nacionales, con rendiciones verificables. |
+| **Seguridad** | Adhesión a programas, seguimiento de hitos, inversión y equipamiento. |
+| **Educación** | Acompañamiento a escuelas y colegios, proyectos y capital humano. |
+
+Cuentas claras es la base: sin expediente, gasto, patrimonio y padrón ordenados, los otros pilares no pueden rendir cuentas.
+
+## El modelo en una página
+
+- **Tres cadenas:** ingresos, gastos y patrimonio.
+- **Cuatro controles:** interno, externo, político y social.
+- **Regla de oro:** quien autoriza no paga; quien paga no registra; quien registra no controla.
+- **Dos reglas de transparencia:** la información institucional se publica conforme a las obligaciones de transparencia; los datos personales se protegen y solo se publican por excepción, con base legal y ofuscación previa.
+
+## Reglas del proyecto
+
+Todo el material se rige por [docs/reglas_del_proyecto.md](docs/reglas_del_proyecto.md): autoría, tipos de documento, veracidad, fuentes, lenguaje, datos personales, versiones y flujo de aprobación.
+
+Resumen de las reglas que más importan:
+
+1. **No aparentar oficialidad municipal** (sin escudo, sello ni voz institucional).
+2. **No afirmar datos sin fuente:** se marca “a verificar”.
+3. **No prometer** roles, plazos, canales o herramientas no aprobados.
+4. **Etiquetar toda capacidad digital:** vigente, en implementación, previsto o prototipo.
+5. **Distinguir documento técnico de pieza de campaña.**
+6. **Proteger datos personales** y no usar los de operativos para otros fines.
+
+## Documentación
+
+- [Índice documental completo](docs/indice_documental.md)
+- [Plan de gobierno (borrador)](docs/plan_de_gobierno.md)
+- [Reglas del proyecto](docs/reglas_del_proyecto.md)
+- [Plan de trabajo hasta la elección](docs/plan_de_trabajo_90_dias.md)
+- [Informe gerencial auditado: Cuentas claras y comunicación](docs/informe_gerencial_cuentas_claras_y_campana_comunicacion_auditado.md)
+- [Cuentas claras: modernización y roles](docs/cuentas_claras_modernizacion_y_roles.md)
+- [Análisis y aplicación a los 4 pilares](docs/analisis_aplicacion_controlmuni_4_pilares.md)
+- [Protocolo de datos públicos y privados](docs/protocolo_datos_publicos_y_privados.md)
+- [Guía de diagnóstico municipal](docs/guia_diagnostico_municipal.md)
+- [Guía de redacción y criterios editoriales](docs/guia_de_redaccion_del_proyecto.md)
+
+## Demo
+
+[https://gabrielow.github.io/CCJardin/](https://gabrielow.github.io/CCJardin/)
+
+> **Prototipo funcional estático:** muestra el modelo de gestión y la vista Gobierno y Roles. No aplica permisos reales, RBAC ni auditoría inmutable. Los datos son sintéticos y seudonimizados: no contiene datos personales reales.
+
+## Privacidad
+
+La demo no publica nombres, DNI/CUIT, domicilios, partidas ni deudas individuales. El padrón se muestra con códigos seudónimos y datos agregados. Ver [protocolo de datos](docs/protocolo_datos_publicos_y_privados.md).
+
+## Marcos de referencia
+
+Tomamos como referencia propuestas provinciales y nacionales. Aclaración que se repite en cada documento: los conceptos del gobierno de Milei, las políticas de capital humano y las propuestas del Ministerio de Desregulación son **marcos nacionales de referencia**, no adopción automática municipal. Las propuestas de La Libertad Avanza Misiones son **referencia provincial**; cada medida debe validarse contra las competencias y la normativa del municipio de Jardín América.
+
+## Cómo colaborar
+
+El equipo es voluntario. Los frentes abiertos son investigación de datos públicos, redacción legal, comunicación y desarrollo de la demo. Los roles no están asignados: ver el [plan de trabajo](docs/plan_de_trabajo_90_dias.md).
 
 ---
 
-## 🏛️ Principios Rectores de la Institucionalidad
-
-Como ente público de **existencia continuada e indefinida**, la plataforma se fundamenta en cuatro principios rectores:
-
-1. **Orden Institucional:** Reglas administrativas previsibles y estructuradas.
-2. **Procesos Claros y Concretos:** Definición explícita de secuencias procedimentales para cada trámite.
-3. **Eficiencia Sólida:** Soluciones reales a las demandas ciudadanas inmediatas y futuras.
-4. **Preservación del Legado:** Custodia inmutable de los expedientes y registros históricos del municipio.
-
-A ellos se suman la **soberanía de datos**, la **gobernanza de datos públicos y privados** y la **neutralidad de los recursos públicos**.
-
-* **Resumen Ejecutivo y Lista Gerencial:** Ver [docs/resumen_ejecutivo_y_lista_gerencial.md](docs/resumen_ejecutivo_y_lista_gerencial.md)
-* **Informe gerencial auditado: Cuentas claras y campaña de comunicación:** Ver [docs/informe_gerencial_cuentas_claras_y_campana_comunicacion_auditado.md](docs/informe_gerencial_cuentas_claras_y_campana_comunicacion_auditado.md) — filosofía, ejes de campaña para la ciudadanía, auditoría por perfiles y plan actualizado.
-* **Guía de Redacción y Criterios Editoriales:** Ver [docs/guia_de_redaccion_del_proyecto.md](docs/guia_de_redaccion_del_proyecto.md)
-* **Marco Estratégico:** Ver [docs/marco_estrategico.md](docs/marco_estrategico.md)
-* **Documento Maestro de Implementación y Mejoras:** Ver [docs/estrategia_de_implementacion_y_mejoras.md](docs/estrategia_de_implementacion_y_mejoras.md)
-* **Reforma de Gestión Patrimonial y Económica:** Ver [docs/reforma_patrimonial_y_economica.md](docs/reforma_patrimonial_y_economica.md)
-* **Protocolo de Datos Públicos y Privados:** Ver [docs/protocolo_datos_publicos_y_privados.md](docs/protocolo_datos_publicos_y_privados.md)
-* **Checklist operativo de publicación y comunicación:** Ver [docs/checklist_publicacion_comunicacion.md](docs/checklist_publicacion_comunicacion.md)
-* **Viabilidad de Licitación de Obras a Pymes Locales:** Ver [docs/licitacion_obras_locales.md](docs/licitacion_obras_locales.md)
-* **Guía de Relevamiento Diagnóstico Municipal:** Ver [docs/guia_diagnostico_municipal.md](docs/guia_diagnostico_municipal.md)
-
----
-
-## Glosario breve (términos canónicos)
-
-- **Lenguaje neutro (obligatorio):** redacción en español neutro, sin duplicaciones innecesarias ni formas como “vecina/vecino” o “ciudadanas/ciudadanos”; se evita “contribuyente(s)”.
-- **Persona obligada al pago de tributos municipales / persona con obligaciones tributarias municipales:** persona física o jurídica con obligaciones tributarias ante el municipio (uso general).
-- **Responsable tributario municipal:** equivalente técnico-jurídico, cuando corresponda tono formal.
-- **Titular / personas titulares (de obligaciones tributarias municipales):** responsables identificados en el padrón o en la cuenta; coherente con “titular autenticado” en la interfaz.
-- **Padrón Unificado:** registro institucional que integra información catastral, comercial y de obligaciones municipales, con privacidad por diseño.
-- **Datos públicos:** información institucional divulgable con fines de transparencia, publicada con cautelas y, si aplica, en formatos abiertos.
-- **Datos privados/sensibles:** información personal o sensible (incluida la situación tributaria individual) protegida; no se publica.
-- **Datos restringidos:** uso interno o reservado (borradores, auditorías en curso, claves), accesible solo por rol y motivo, con trazabilidad.
-- **Secreto fiscal y tributario municipal:** prohíbe difundir declaraciones o la situación individual de cada persona obligada al pago.
-
-## 🏛️ Módulos de Operación Institucional
-
-1. **Pilares Estratégicos:** Estado, proyectos y avance de los cuatro pilares.
-2. **Gobierno y Roles:** Organigrama funcional, catálogo de roles del Ejecutivo y del Legislativo, matriz RACI y controles.
-3. **Control de Gestión Directiva:** Supervisión de desempeño, tiempos de resolución e indicadores por pilar.
-4. **Registro de Expedientes y Archivo Histórico:** Caratulado, derivación y custodia de trámites administrativos.
-5. **Proyectos y Adhesiones:** Ciclo de vida de programas provinciales, nacionales, provisionales y municipales.
-6. **Ordenamiento Tributario y Rentas:** Determinación transparente de tasas, consulta del titular autenticado y comprobantes oficiales, sin exposición pública de deudas individuales.
-7. **Administración Financiera, Presupuesto y Gastos:** Circuito legal en 4 etapas (*Reserva* → *Compromiso* → *Devengado* → *Orden de Pago*) y proveedores.
-8. **Patrimonio Municipal y Parque Automotor:** Inventario de bienes inmuebles/muebles (QR), control de maquinaria, combustible y stock de depósito.
-9. **Atención Territorial e Incidencias:** Clasificación, despacho y resolución de trabajos de conservación urbana.
-10. **Padrón Unificado de Personas y Establecimientos:** Registro institucional seudonimizado de habitantes, inmuebles, comercios y establecimientos, con acceso interno por rol, motivo y auditoría.
-
----
-
-## 🛠️ Fundamento Técnico y Soberanía de Datos
-
-* **Arquitectura:** Diseñada con estándares abiertos e interoperables para garantizar la migración y continuidad del archivo público a través del tiempo.
-* **Interfaz de Usuario:** Limpia, sobria, de alta legibilidad e institucionalidad.
-* **Persistencia prevista:** Base de datos relacional orientada a la integridad referencial y auditoría inmutable de operaciones.
-
-### Estado del prototipo
-
-La versión actual es un **prototipo funcional estático** que permite demostrar los circuitos centrales: pilares, expedientes, proyectos y adhesiones, rentas, patrimonio, incidencias y padrón. Para operación real requiere backend, base de datos persistente, autenticación por roles, auditoría inmutable y adjuntos documentales, conforme al [análisis y aplicación](docs/analisis_aplicacion_controlmuni_4_pilares.md).
-
----
-
-## 💻 Ejecución del Sistema
-
-Abrir `index.html` en cualquier navegador web estándar o iniciar mediante servidor web local (`npx serve .` o Node.js).
+*Repositorio de trabajo. Los documentos pueden cambiar sin aviso. Ningún contenido aquí constituye un acto de gobierno ni una promesa electoral formalizada.*

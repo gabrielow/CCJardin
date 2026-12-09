@@ -1,5 +1,8 @@
 # Guía de Redacción y Criterios Editoriales del Proyecto
-**Municipalidad de Jardín América, Provincia de Misiones, Argentina**
+
+> **Documento de propuesta política.** Autoría: La Libertad Avanza Misiones – Jardín América. No es un documento oficial de la Municipalidad de Jardín América. · **Tipo:** Regla interna · **Estado:** borrador · **Versión:** 0.1 · **Fecha:** 2026-12-09
+
+**La Libertad Avanza Misiones – Jardín América** · Propuesta para la Municipalidad de Jardín América, Provincia de Misiones, Argentina
 **Sistema de Ordenamiento y Gestión Municipal (ControlMuni)**
 
 ---
@@ -46,6 +49,22 @@ Su objetivo es asegurar que la producción documental mantenga una postura sobri
 * **Uso:** no se reemplaza por “digitalización”, “modernización digital” o “sistema informático” como descripción completa del pilar.
 * **Estado del proyecto:** toda pieza debe distinguir entre visión/propuesta en desarrollo e implementación vigente. No se anuncian roles, canales o plazos no validados.
 
+### 2.7. Voz y persona gramatical
+* **Español neutro, sin voseo.** Se usa el impersonal (“se propone”, “se registra”) o “usted” cuando corresponde dirigirse a una persona.
+  - *Incorrecto:* “usá”, “tenés”, “podés”, “solicitá”.
+  - *Correcto:* “utilice”, “tiene”, “puede”, “solicite”.
+
+### 2.8. Separación de voces: documento técnico y campaña
+* **Documento técnico:** tono institucional neutro, sin nombres de candidaturas ni consignas. Se usa para análisis, propuestas de implementación y conversación con áreas.
+* **Material de campaña:** puede ser estéticamente neutro, pero debe indicar con claridad quién lo emite y qué propone.
+* **Prohibido mezclar** ambas voces en un mismo archivo.
+
+### 2.9. Marcos de referencia
+* Cuando se mencionen estrategias del gobierno de Milei, políticas de capital humano, propuestas del Ministerio de Desregulación o propuestas provinciales, se aclara **cada vez** que son **marcos de referencia** y no adopción automática municipal.
+
+### 2.10. Documento rector
+* Las reglas completas de autoría, tipos, estados, datos y aprobación están en [reglas_del_proyecto.md](reglas_del_proyecto.md). Esta guía desarrolla solo los criterios editoriales.
+
 ---
 
 ## 3. Matriz de Corrección Estilística
@@ -57,4 +76,4 @@ Su objetivo es asegurar que la producción documental mantenga una postura sobri
 | "Cambio del término X por Y..." | "La estandarización procedimental contempla..." |
 | "En lugar de usar carteles físicos se..." | "La difusión se canaliza principalmente por los canales oficiales, con las excepciones que exija la normativa..." |
 | "Modernización y tecnología de punta..." | "Integridad del registro digital y soberanía de los datos..." |
-| "Gestión del Intendente [Nombre]..." | "Municipalidad de Jardín América..." |
+| "Gestión del Intendente [Nombre]..." | En documento técnico: “La propuesta para la Municipalidad de Jardín América...”. En campaña: “Nuestra propuesta para...”. Nunca aparentar voz oficial municipal. |

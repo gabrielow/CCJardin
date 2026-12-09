@@ -1,5 +1,8 @@
 # Análisis y Aplicación de ControlMuni a los 4 Pilares de la Gestión Municipal
-**Municipalidad de Jardín América, Provincia de Misiones, Argentina**
+
+> **Documento de propuesta política.** Autoría: La Libertad Avanza Misiones – Jardín América. No es un documento oficial de la Municipalidad de Jardín América. · **Tipo:** Propuesta · marco de aplicación · **Estado:** borrador · **Versión:** 0.1 · **Fecha:** 2026-12-09
+
+**La Libertad Avanza Misiones – Jardín América** · Propuesta para la Municipalidad de Jardín América, Provincia de Misiones, Argentina
 
 > **Estado:** documento de visión y propuesta en desarrollo. No hay personas asignadas a los roles, canales oficiales relevados, normativa local validada ni capacidad presupuestaria confirmada. Las referencias a responsables, plazos y herramientas son propuestas a validar.
 

@@ -1,5 +1,8 @@
 # Marco Estratégico e Institucional de Perdurabilidad
-**Municipalidad de Jardín América, Provincia de Misiones, Argentina**
+
+> **Documento de propuesta política.** Autoría: La Libertad Avanza Misiones – Jardín América. No es un documento oficial de la Municipalidad de Jardín América. · **Tipo:** Marco institucional · **Estado:** borrador · **Versión:** 0.1 · **Fecha:** 2026-12-09
+
+**La Libertad Avanza Misiones – Jardín América** · Propuesta para la Municipalidad de Jardín América, Provincia de Misiones, Argentina
 **Sistema de Ordenamiento y Gestión Municipal (ControlMuni)**
 
 > **Estado:** documento de principios y visión institucional. No constituye normativa vigente ni implica roles asignados, plazos aprobados o capacidad operativa confirmada.

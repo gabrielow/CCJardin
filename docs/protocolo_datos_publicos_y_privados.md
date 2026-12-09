@@ -1,5 +1,8 @@
 # Estandarización y Protocolos de Administración de Datos Públicos y Privados
-**Municipalidad de Jardín América, Provincia de Misiones, Argentina**
+
+> **Documento de propuesta política.** Autoría: La Libertad Avanza Misiones – Jardín América. No es un documento oficial de la Municipalidad de Jardín América. · **Tipo:** Marco técnico de datos · **Estado:** borrador · **Versión:** 0.1 · **Fecha:** 2026-12-09
+
+**La Libertad Avanza Misiones – Jardín América** · Propuesta para la Municipalidad de Jardín América, Provincia de Misiones, Argentina
 **Sistema de Ordenamiento y Gestión Municipal (ControlMuni)**
 
 ---

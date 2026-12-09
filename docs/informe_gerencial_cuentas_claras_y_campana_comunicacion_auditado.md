@@ -1,6 +1,9 @@
 # Informe gerencial (auditado): Filosofía de Cuentas claras y campaña de comunicación para la ciudadanía de Jardín América
 
-**Municipalidad de Jardín América, Provincia de Misiones, Argentina**  
+> **Documento de propuesta política.** Autoría: La Libertad Avanza Misiones – Jardín América. No es un documento oficial de la Municipalidad de Jardín América. · **Tipo:** Auditoría · plan de comunicación · **Estado:** borrador · **Versión:** 0.1 · **Fecha:** 2026-12-09
+
+
+**La Libertad Avanza Misiones – Jardín América** · Propuesta para la Municipalidad de Jardín América, Provincia de Misiones, Argentina
 **Fecha:** 07/12/2026  
 **Estado:** Documento gerencial con auditoría de plan y versión actualizada (post-auditoría). **Proyecto en desarrollo:** sin roles asignados, canales oficiales relevados, normativa local validada ni capacidad operativa confirmada.  
 **Criterios transversales:** español neutro; no se usa “contribuyente(s)”. Transparencia diferencial: la información institucional se publica conforme a las obligaciones de transparencia; los datos personales y sensibles se protegen y solo se publican por excepción, con autorización o mandato legal y ofuscación/anonimización previa; si hay riesgo de reidentificación, no se publica.
@@ -503,4 +506,25 @@ La [guía de diagnóstico municipal](guia_diagnostico_municipal.md) es el punto 
 ### 12.5. Regla de cierre
 
 > El proyecto no se considera “listo para comunicar” hasta que exista **línea de base validada, responsables designados y canales oficiales confirmados**. Mientras tanto, toda pieza debe presentarse como **visión o propuesta en desarrollo**, nunca como implementación vigente.
+
+---
+
+## 13. Ronda 5 — Reencuadre político del proyecto
+
+**Fecha:** 2026-12-09  
+**Decisión de la conducción:** el proyecto es una propuesta de gobierno de La Libertad Avanza Misiones – Jardín América, no un documento oficial de la Municipalidad.
+
+| Tema | Decisión |
+|------|----------|
+| Identidad | Propuesta política de la lista local, en articulación con la conducción provincial. Se elimina la apariencia de voz municipal. |
+| Candidaturas | Gabriel Benítez (intendente) y Gabriel Wolhein (concejal), según la información provista; confirmar con la lista oficial. |
+| Propósito | Organizar el cambio de gestión municipal con herramientas digitales y capacidad de control mediante la información. |
+| Mensaje oficial | “Cuentas claras es más que software; es reestructuración del sistema de gestión municipal”. |
+| Documentos | Se agrega autoría política, tipo y estado a cada documento; se mantiene el ámbito de aplicación municipal. |
+| Reglas | Se crea `docs/reglas_del_proyecto.md` como documento rector (autoría, tipos, estados, fuentes, lenguaje, datos, versiones, aprobación). |
+| Estructura | Se crean `docs/indice_documental.md`, `docs/plan_de_trabajo_90_dias.md` y `docs/plantilla_documento.md`. |
+| Demo | Se identifica como prototipo de una propuesta: “Equipo de Gobierno – Propuesta LLA Misiones”, no “Administración Municipal”. |
+| Marcos de referencia | Se reitera que las propuestas nacionales y provinciales son referencias, no adopción automática municipal. |
+
+**Pendiente:** copia local de los 220 proyectos en PDF (sin analizar su contenido hasta indicación expresa), triage por competencia municipal, plan de gobierno corto y auditoría de escritorio.
 

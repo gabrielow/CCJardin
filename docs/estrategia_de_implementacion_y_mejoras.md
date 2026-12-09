@@ -1,5 +1,8 @@
 # Documento Maestro: Profundización Estratégica, Estrategia por Hitos de Maduración y Catálogo de Mejoras Prioritarias
-**Municipalidad de Jardín América, Provincia de Misiones, Argentina**
+
+> **Documento de propuesta política.** Autoría: La Libertad Avanza Misiones – Jardín América. No es un documento oficial de la Municipalidad de Jardín América. · **Tipo:** Implementación · **Estado:** borrador · **Versión:** 0.1 · **Fecha:** 2026-12-09
+
+**La Libertad Avanza Misiones – Jardín América** · Propuesta para la Municipalidad de Jardín América, Provincia de Misiones, Argentina
 **Sistema de Ordenamiento y Gestión Municipal (ControlMuni)**
 
 > **Estado:** propuesta conceptual en desarrollo. No sustituye la normativa vigente ni implica aprobación, roles asignados, plazos comprometidos o capacidad presupuestaria confirmada. Las etapas, hitos y mejoras son un marco de referencia para diagnóstico, adecuación y validación institucional.

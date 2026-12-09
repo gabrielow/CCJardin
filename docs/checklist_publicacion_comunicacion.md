@@ -1,5 +1,8 @@
 # Checklist operativo de publicación y comunicación institucional
-**Municipalidad de Jardín América — Pilar Cuentas claras**
+
+> **Documento de propuesta política.** Autoría: La Libertad Avanza Misiones – Jardín América. No es un documento oficial de la Municipalidad de Jardín América. · **Tipo:** Herramienta de control · **Estado:** borrador · **Versión:** 0.1 · **Fecha:** 2026-12-09
+
+**La Libertad Avanza Misiones – Jardín América** · Propuesta para la Municipalidad de Jardín América, Provincia de Misiones, Argentina
 
 Uso interno. Completar antes de publicar cualquier pieza (web, redes, impreso, presentación o respuesta a medios). Si algún punto crítico no se cumple, **no publicar**.
 

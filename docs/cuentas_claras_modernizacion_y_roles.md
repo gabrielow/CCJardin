@@ -1,5 +1,8 @@
 # Cuentas Claras: Modernización de la Gestión Municipal, Roles Funcionales y Estrategia de Optimización
-**Municipalidad de Jardín América, Provincia de Misiones, Argentina**
+
+> **Documento de propuesta política.** Autoría: La Libertad Avanza Misiones – Jardín América. No es un documento oficial de la Municipalidad de Jardín América. · **Tipo:** Propuesta · modelo de gestión y roles · **Estado:** borrador · **Versión:** 0.1 · **Fecha:** 2026-12-09
+
+**La Libertad Avanza Misiones – Jardín América** · Propuesta para la Municipalidad de Jardín América, Provincia de Misiones, Argentina
 **Pilar 1 — Cuentas claras**
 
 > **Estado:** documento de visión y propuesta en desarrollo. El catálogo de roles, la matriz RACI y las fases son un **modelo de diseño**, no designaciones ni plazos aprobados. No hay personas asignadas, canales definidos, normativa local validada ni capacidad operativa confirmada.

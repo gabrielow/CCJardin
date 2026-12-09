@@ -1,5 +1,8 @@
 # Matriz Ejecutiva: Aplicación de ControlMuni a los 4 Pilares
-**Municipalidad de Jardín América, Provincia de Misiones, Argentina**
+
+> **Documento de propuesta política.** Autoría: La Libertad Avanza Misiones – Jardín América. No es un documento oficial de la Municipalidad de Jardín América. · **Tipo:** Propuesta · matriz ejecutiva · **Estado:** borrador · **Versión:** 0.1 · **Fecha:** 2026-12-09
+
+**La Libertad Avanza Misiones – Jardín América** · Propuesta para la Municipalidad de Jardín América, Provincia de Misiones, Argentina
 
 > Documento ejecutivo de consulta rápida. El análisis completo y el diseño de aplicación se desarrollan en [analisis_aplicacion_controlmuni_4_pilares.md](analisis_aplicacion_controlmuni_4_pilares.md). El desarrollo específico del pilar Cuentas claras está en [cuentas_claras_modernizacion_y_roles.md](cuentas_claras_modernizacion_y_roles.md).
 
