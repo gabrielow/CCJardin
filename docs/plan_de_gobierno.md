@@ -181,7 +181,7 @@ El costo de cada medida queda **a estimar** después de la auditoría. No se pre
 
 ## 13. Datos y privacidad
 
-Se aplica el [protocolo de datos](protocolo_datos_publicos_y_privados.md): información institucional pública; datos personales protegidos, agregados o seudonimizados; publicación de datos personales solo por excepción y con base legal. La demo no contiene datos reales.
+La protección de datos personales y tributarios es una obligación legal (Ley 25.326 y secreto fiscal), no un eje de campaña: se presume su cumplimiento. La información institucional es pública; los datos personales de la recaudación no se publican. La demo no contiene datos reales. Ver [protocolo de datos](protocolo_datos_publicos_y_privados.md).
 
 ## 14. Marcos de referencia
 

@@ -6,7 +6,7 @@
 **La Libertad Avanza Misiones – Jardín América** · Propuesta para la Municipalidad de Jardín América, Provincia de Misiones, Argentina
 **Fecha:** 07/12/2026  
 **Estado:** Documento gerencial con auditoría de plan y versión actualizada (post-auditoría). **Proyecto en desarrollo:** sin roles asignados, canales oficiales relevados, normativa local validada ni capacidad operativa confirmada.  
-**Criterios transversales:** español neutro; no se usa “contribuyente(s)”. Transparencia diferencial: la información institucional se publica conforme a las obligaciones de transparencia; los datos personales y sensibles se protegen y solo se publican por excepción, con autorización o mandato legal y ofuscación/anonimización previa; si hay riesgo de reidentificación, no se publica.
+**Criterios transversales:** español neutro; no se usa “contribuyente(s)”. La protección de datos personales es una obligación legal, no un eje de campaña, y se rige por el [protocolo de datos](protocolo_datos_publicos_y_privados.md).
 
 ---
 
@@ -41,7 +41,7 @@ En conjunto, Cuentas claras es un **modelo de gobierno municipal** que hace posi
 2. **Trazabilidad:** huella (quién, cuándo, fundamento) y estados verificables.
 3. **Separación de funciones:** quien autoriza no paga, quien paga no registra, quien registra no controla.
 4. **Fuente única:** cargar una vez, reutilizar (padrón, expediente, gasto, patrimonio).
-5. **Privacidad por defecto, publicación de datos personales por excepción:** la información institucional se publica conforme a las obligaciones de transparencia; los datos personales y sensibles se protegen y solo se publican con autorización o mandato legal, con **ofuscación/anonimización previa**; ante riesgo de reidentificación, no publicar.
+5. **Datos personales:** no se publican. Su tratamiento se rige por la ley y el protocolo aplicable, con independencia de la campaña.
 
 ### 2.3. Tres cadenas
 

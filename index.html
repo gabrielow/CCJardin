@@ -82,12 +82,6 @@
             <span>Incidencias Territoriales</span>
           </a>
         </li>
-        <li class="nav-item">
-          <a class="nav-link" data-target="sec-padron">
-            <span class="nav-icon"><i class="fa-solid fa-address-book"></i></span>
-            <span>Padrón Unificado</span>
-          </a>
-        </li>
       </ul>
     </div>
 
@@ -798,95 +792,6 @@
 
 
       <!-- SECTION 6: PADRÓN UNIFICADO -->
-      <section id="sec-padron" class="page-section">
-        <div class="card">
-          <div class="card-header">
-            <h3 class="card-title"><i class="fa-solid fa-address-book"></i> Padrón Unificado</h3>
-            <span class="badge badge-success"><i class="fa-solid fa-lock"></i> Privacidad por diseño</span>
-          </div>
-
-          <div class="privacy-banner">
-            <i class="fa-solid fa-shield-halved"></i>
-            <div>
-              <strong>Los datos personales y la situación tributaria individual son privados.</strong>
-              <p>Esta vista publica solo información agregada y registros seudonimizados (códigos VE / EST / ORG). No se exhiben nombres, DNI/CUIT, domicilios exactos, partidas ni montos de deuda. El acceso interno requiere rol habilitado, motivo y registro de auditoría. Marco: Ley 25.326 de Protección de Datos Personales y secreto fiscal.</p>
-            </div>
-          </div>
-
-          <div class="padron-stats" id="padron-stats">
-            <!-- JS Population -->
-          </div>
-
-          <div class="access-panel">
-            <div>
-              <h4><i class="fa-solid fa-user-lock"></i> Acceso interno a datos individuales</h4>
-              <p>En producción, solo los roles habilitados (Rentas, Auditoría interna, Concejo con competencia, Asesoría Legal) pueden consultar identidad, domicilio o montos. Cada consulta exige un motivo y queda en el registro inmutable de auditoría.</p>
-            </div>
-            <div class="access-actions">
-              <span id="padron-acceso-estado"></span>
-              <button class="btn btn-primary" onclick="solicitarAccesoInterno()"><i class="fa-solid fa-key"></i> Solicitar acceso</button>
-              <button class="btn btn-outline" onclick="cerrarAccesoInterno()"><i class="fa-solid fa-lock"></i> Cerrar acceso</button>
-            </div>
-          </div>
-
-          <div class="filter-bar">
-            <input type="text" id="search-padron" class="form-input search-box" placeholder="Buscar por código, zona, tipo o rubro...">
-            <select id="filter-tipo-padron" class="form-select" style="max-width:220px;">
-              <option value="">Todos los tipos</option>
-              <option value="Persona">Personas</option>
-              <option value="Comercio">Comercios</option>
-              <option value="Educación">Educación</option>
-              <option value="Salud">Salud</option>
-              <option value="Organización">Organizaciones</option>
-            </select>
-            <select id="filter-estado-padron" class="form-select" style="max-width:220px;">
-              <option value="">Todas las situaciones</option>
-              <option value="Al día">Al día</option>
-              <option value="Regularización">En regularización</option>
-              <option value="Vencido">Vencido</option>
-            </select>
-          </div>
-
-          <div class="table-responsive">
-            <table class="custom-table">
-              <thead>
-                <tr>
-                  <th>Código seudónimo</th>
-                  <th>Tipo</th>
-                  <th>Zona</th>
-                  <th>Categoría / Rubro</th>
-                  <th>Situación</th>
-                  <th>Acciones</th>
-                </tr>
-              </thead>
-              <tbody id="table-padron-body">
-                <!-- JS Population -->
-              </tbody>
-            </table>
-          </div>
-
-          <h4 class="section-subtitle"><i class="fa-solid fa-clipboard-list"></i> Auditoría de accesos de esta sesión</h4>
-          <p class="muted-note" style="margin-top:0;"><i class="fa-solid fa-circle-info"></i> En producción, el registro de auditoría es de acceso restringido para Auditoría interna y los órganos de control. Aquí se muestra como simulación para hacer visible la trazabilidad.</p>
-          <div class="table-responsive">
-            <table class="custom-table">
-              <thead>
-                <tr>
-                  <th>Fecha y hora</th>
-                  <th>Rol</th>
-                  <th>Motivo</th>
-                  <th>Registros</th>
-                  <th>Resultado</th>
-                </tr>
-              </thead>
-              <tbody id="auditoria-padron-body">
-                <!-- JS Population -->
-              </tbody>
-            </table>
-          </div>
-
-          <p class="muted-note"><i class="fa-solid fa-circle-info"></i> La demo no contiene datos personales reales ni importes. En producción, la base del padrón permanece en el servidor municipal: el navegador solo recibe los campos habilitados para el rol autenticado.</p>
-        </div>
-      </section>
 
     </div>
   </main>
@@ -1092,37 +997,6 @@
 </div>
 
 <!-- MODAL: ACCESO INTERNO AL PADRÓN -->
-<div class="modal-overlay" id="modal-acceso-interno">
-  <div class="modal-box">
-    <div class="modal-header">
-      <h3><i class="fa-solid fa-user-lock" style="color:var(--accent);"></i> Acceso Interno a Datos Individuales</h3>
-      <button class="modal-close">&times;</button>
-    </div>
-    <form id="form-acceso-interno">
-      <div class="privacy-inline">
-        <i class="fa-solid fa-triangle-exclamation"></i>
-        Acceso simulado con fines demostrativos. En producción exige autenticación, rol habilitado y queda en el registro inmutable de auditoría. La demo no contiene identidades ni montos reales.
-      </div>
-      <div class="form-group">
-        <label class="form-label">Rol solicitante</label>
-        <select id="select-rol-acceso" class="form-select" required>
-          <option value="Rentas">Rentas — consulta de obligaciones</option>
-          <option value="Auditoría interna">Auditoría interna — control</option>
-          <option value="Concejo Deliberante">Concejo Deliberante — control político</option>
-          <option value="Asesoría Legal">Asesoría Legal — dictamen</option>
-        </select>
-      </div>
-      <div class="form-group">
-        <label class="form-label">Motivo de la consulta</label>
-        <textarea id="input-motivo-acceso" class="form-input" rows="3" required placeholder="Ej.: verificación de plan de regularización"></textarea>
-      </div>
-      <div style="display:flex; justify-content:flex-end; gap:0.5rem; margin-top:1.5rem;">
-        <button type="button" class="btn btn-outline" onclick="closeModal('modal-acceso-interno')">Cancelar</button>
-        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-key"></i> Habilitar acceso simulado</button>
-      </div>
-    </form>
-  </div>
-</div>
 
 <script src="js/app.js"></script>
 </body>

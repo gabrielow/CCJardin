@@ -1,6 +1,6 @@
 # Estandarización y Protocolos de Administración de Datos Públicos y Privados
 
-> **Documento de propuesta política.** Autoría: La Libertad Avanza Misiones – Jardín América. No es un documento oficial de la Municipalidad de Jardín América. · **Tipo:** Marco técnico de datos · **Estado:** borrador · **Versión:** 0.1 · **Fecha:** 2026-12-09
+> **Documento técnico de referencia.** Autoría: La Libertad Avanza Misiones – Jardín América. No es un documento oficial de la Municipalidad de Jardín América. · **Tipo:** Marco técnico de datos · **Estado:** referencia legal y técnica (no es eje de campaña) · **Versión:** 0.1 · **Fecha:** 2026-12-09
 
 **La Libertad Avanza Misiones – Jardín América** · Propuesta para la Municipalidad de Jardín América, Provincia de Misiones, Argentina
 **Sistema de Ordenamiento y Gestión Municipal (ControlMuni)**
@@ -14,6 +14,8 @@ El manejo de la información en una **institución pública de vida infinita** d
 Este protocolo establece los criterios de clasificación, estándares de seguridad, niveles de acceso y reglas de publicación de los datos administrados por la Municipalidad de Jardín América.
 
 > **Estado de implementación:** las medidas técnicas de este protocolo (autenticación por roles, cifrado, log inmutable, bóveda de identidad) son **requisitos para la puesta en producción**. La demo pública es estática, no contiene datos personales reales y no implementa esas capacidades.
+>
+> **Naturaleza y alcance:** estas reglas se aplican a **todos** los datos municipales, con o sin gestión online de trámites. No son una propuesta de campaña: son **obligaciones legales** (Ley 25.326, secreto fiscal y tributario, normativa provincial aplicable) que se presumen de cumplimiento. La Municipalidad de Jardín América es la responsable del tratamiento; la implementación corresponde al municipio.
 
 ---
 

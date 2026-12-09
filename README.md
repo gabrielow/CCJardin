@@ -96,7 +96,7 @@ Resumen de las reglas que más importan:
 
 ## Privacidad
 
-La demo no publica nombres, DNI/CUIT, domicilios, partidas ni deudas individuales. El padrón se muestra con códigos seudónimos y datos agregados. Ver [protocolo de datos](docs/protocolo_datos_publicos_y_privados.md).
+La demo no contiene datos personales reales. La protección de datos personales y tributarios es una obligación legal (Ley 25.326 y secreto fiscal), no un eje de campaña. Ver [protocolo de datos](docs/protocolo_datos_publicos_y_privados.md).
 
 ## Marcos de referencia
 
