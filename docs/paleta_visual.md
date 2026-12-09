@@ -150,27 +150,31 @@ Reglas:
 5. **Tipografía:** la demo cargaba Google Fonts desde un servidor externo, lo que expone la IP de las personas visitantes. Se retiró y se usa tipografía del sistema.
 6. **Paleta clara vs. interfaz:** la paleta documentada es para superficies claras. La demo usa una adaptación oscura para lectura en pantalla y estética de campaña.
 
-## 7. Tema oscuro aplicado a la demo
+## 7. Tema claro aplicado a la demo
 
 **Aplicado el 2026-12-09** en `css/styles.css`, `js/app.js` e `index.html`. Es reversible con el control de versiones.
 
+Criterio: fondo claro para transmitir claridad y transparencia; verde Misiones como identidad; violeta jacarandá como firma partidaria y color de información; tierra colorada solo como acento. La barra lateral se mantiene en verde profundo como ancla institucional.
+
 | Token | Hex | Uso en la demo |
 |---|---|---|
-| Fondo | `#151217` | Fondo general |
-| Tarjeta | `#1E1A22` | Paneles y tarjetas |
-| Barra lateral | `#0E0C10` | Navegación |
-| Borde | `#342C3B` | Separadores |
-| Texto principal | `#F7F3F6` | Contenido |
-| Texto secundario | `#A39AAB` | Ayudas |
-| Verde Misiones | `#5FC493` | Primario, éxito, pilar Cuentas claras |
-| Violeta Jacarandá | `#B49BE8` | Secundario, información, firma partidaria |
-| Tierra colorada | `#D98B72` | Acento, advertencia, educación |
-| Riesgo | `#E07A63` | Alertas, salud |
+| Fondo | `#F6F1E7` | Fondo general (arena) |
+| Tarjeta | `#FFFFFF` | Paneles y tarjetas |
+| Barra lateral | `#0F3D2C` | Navegación (verde profundo) |
+| Borde | `#D9D1C3` | Separadores |
+| Texto principal | `#20261F` | Contenido |
+| Texto secundario | `#5B665E` | Ayudas |
+| Verde Misiones | `#14603F` | Primario, éxito, pilar Cuentas claras |
+| Violeta Jacarandá | `#574787` | Secundario, información, firma partidaria |
+| Tierra colorada | `#8C3120` | Acento, advertencia, educación |
+| Riesgo | `#A03A26` | Alertas, salud |
 
-**Contrastes verificados sobre `#151217`:** texto principal 16.9:1 · verde 8.7:1 · violeta 7.8:1 · tierra 7.0:1 · riesgo 6.3:1 · texto secundario 6.9:1. Botón verde con texto oscuro: 7.2:1. Botón tierra con blanco: 6.7:1.
+**Contrastes verificados:** texto principal sobre fondo 13.7:1 · sobre tarjeta 15.5:1 · verde 6.7:1 · violeta 7.0:1 · tierra 7.2:1 · riesgo 6.0:1 · texto secundario 5.3:1 · botón verde con blanco 7.6:1 · botón tierra con blanco 6.7:1 · texto de la barra lateral sobre verde 11.1:1.
 
-**Verificación técnica:** sin errores de consola; variables CSS y tipografía comprobadas en el navegador; `node --check js/app.js` sin errores.
+**Auditoría automática:** se recorrieron las 10 secciones de la demo y se calculó el contraste de cada texto visible contra su fondo efectivo. Resultado: **0 problemas** por debajo de AA. Sin errores de consola. `node --check js/app.js` sin errores.
+
+**Tipografía:** se retiró Google Fonts y se usa la tipografía del sistema, sin pedidos a servidores externos.
 
 **Pendiente de aprobación:** la conducción provincial debe validar la identidad visual y cualquier uso de símbolos del partido. La demo es una propuesta, no una pieza oficial de campaña.
 
-La vista previa en `paleta_visual.html` muestra la versión clara de referencia.
+La vista previa en `paleta_visual.html` muestra la paleta clara de referencia.
