@@ -150,17 +150,32 @@ Reglas:
 5. **Tipografía:** la demo cargaba Google Fonts desde un servidor externo, lo que expone la IP de las personas visitantes. Se retiró y se usa tipografía del sistema.
 6. **Paleta clara vs. interfaz:** la paleta documentada es para superficies claras. La demo usa una adaptación oscura para lectura en pantalla y estética de campaña.
 
-## 7. Tema claro aplicado a la demo
+## 7. Marca LLA (manual de marca)
+
+**Fuente:** `Manual de marca LLA.pdf` provisto por el equipo (título interno: “Manual de marca LLA logo violeta”).
+
+**Colores de marca identificados en el manual:**
+
+| Referencia | Aproximación hex | Uso propuesto |
+|---|---|---|
+| PANTONE 2745 C | `#280071` | Violeta principal de marca; barra lateral de la demo. |
+| PANTONE 2765 C | `#201547` | Violeta profundo secundario; fondos y contraste. |
+
+> **Advertencia:** las conversiones de Pantone a hex varían entre fuentes y no son oficiales. El valor exacto debe confirmarse con la conducción provincial y su manual impreso. El manual también referencia tipografías Montserrat, Gotham y Lato; Gotham es una fuente licenciada y no se distribuye en este repositorio.
+
+**Regla de uso:** no se reproduce el logotipo ni los símbolos del partido en este repositorio. Solo se usan colores y criterios tipográficos, conforme a la regla R-23 (autorización de la conducción provincial).
+
+## 8. Tema claro aplicado a la demo
 
 **Aplicado el 2026-12-09** en `css/styles.css`, `js/app.js` e `index.html`. Es reversible con el control de versiones.
 
-Criterio: fondo claro para transmitir claridad y transparencia; verde Misiones como identidad; violeta jacarandá como firma partidaria y color de información; tierra colorada solo como acento. La barra lateral se mantiene en verde profundo como ancla institucional.
+Criterio: fondo claro para transmitir claridad y transparencia; verde Misiones como identidad territorial; violeta jacarandá como firma partidaria y color de información; tierra colorada solo como acento. La barra lateral usa el **violeta de marca LLA** (`#280071`, aproximación de Pantone 2745 C).
 
 | Token | Hex | Uso en la demo |
 |---|---|---|
 | Fondo | `#F6F1E7` | Fondo general (arena) |
 | Tarjeta | `#FFFFFF` | Paneles y tarjetas |
-| Barra lateral | `#0F3D2C` | Navegación (verde profundo) |
+| Barra lateral | `#280071` | Navegación (violeta de marca LLA) |
 | Borde | `#D9D1C3` | Separadores |
 | Texto principal | `#20261F` | Contenido |
 | Texto secundario | `#5B665E` | Ayudas |
@@ -169,7 +184,7 @@ Criterio: fondo claro para transmitir claridad y transparencia; verde Misiones c
 | Tierra colorada | `#8C3120` | Acento, advertencia, educación |
 | Riesgo | `#A03A26` | Alertas, salud |
 
-**Contrastes verificados:** texto principal sobre fondo 13.7:1 · sobre tarjeta 15.5:1 · verde 6.7:1 · violeta 7.0:1 · tierra 7.2:1 · riesgo 6.0:1 · texto secundario 5.3:1 · botón verde con blanco 7.6:1 · botón tierra con blanco 6.7:1 · texto de la barra lateral sobre verde 11.1:1.
+**Contrastes verificados:** texto principal sobre fondo 13.7:1 · sobre tarjeta 15.5:1 · verde 6.7:1 · violeta 7.0:1 · tierra 7.2:1 · riesgo 6.0:1 · texto secundario 5.3:1 · botón verde con blanco 7.6:1 · botón tierra con blanco 6.7:1 · texto de la barra lateral sobre violeta 14.4:1 · verde de acento sobre violeta 9.1:1.
 
 **Auditoría automática:** se recorrieron las 10 secciones de la demo y se calculó el contraste de cada texto visible contra su fondo efectivo. Resultado: **0 problemas** por debajo de AA. Sin errores de consola. `node --check js/app.js` sin errores.
 
