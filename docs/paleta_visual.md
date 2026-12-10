@@ -167,7 +167,7 @@ Reglas:
 
 ## 8. Tema claro aplicado a la demo
 
-**Aplicado el 2026-12-09** en `css/styles.css`, `js/app.js` e `index.html`. Es reversible con el control de versiones.
+**Aplicado el 2026-12-09** en `css/styles.css`, `js/app.js` y `demo.html` (prototipo). Es reversible con el control de versiones.
 
 Criterio: fondo claro para transmitir claridad y transparencia; verde Misiones como identidad territorial; violeta jacarandá como firma partidaria y color de información; tierra colorada solo como acento. La barra lateral usa el **violeta de marca LLA** (`#280071`, aproximación de Pantone 2745 C).
 

@@ -90,7 +90,7 @@ Esto evita la creación de sistemas duplicados y garantiza que "cuentas claras" 
 | Autenticación | Ninguna. | No hay control de acceso por rol. |
 | Auditoría | Ninguna. | No se cumple aún el registro inmutable previsto en la documentación. |
 | Interoperabilidad | Ninguna. | No hay conectores con organismos provinciales o nacionales. |
-| Despliegue | Apertura directa de `index.html` o servidor local simple. | Adecuado para prototipo y demostración. |
+| Despliegue | Apertura directa de `demo.html` o servidor local simple. | Adecuado para prototipo y demostración. |
 
 ### 4.2. Módulos existentes
 
