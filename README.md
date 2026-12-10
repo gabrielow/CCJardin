@@ -90,7 +90,8 @@ Resumen de las reglas que más importan:
 
 ## Demo
 
-[https://gabrielow.github.io/CCJardin/](https://gabrielow.github.io/CCJardin/)
+- **Página de propuesta (campaña):** [propuesta.html](propuesta.html) — borrador; faltan el número de WhatsApp y el dato medible del sistema de turnos.
+- **Prototipo del sistema:** [https://gabrielow.github.io/CCJardin/](https://gabrielow.github.io/CCJardin/)
 
 > **Prototipo funcional estático:** muestra el modelo de gestión y la vista Gobierno y Roles. No aplica permisos reales, RBAC ni auditoría inmutable. Los datos son sintéticos y seudonimizados: no contiene datos personales reales.
 
